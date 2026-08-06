@@ -1,0 +1,399 @@
+** Drc report for LN2_Thermo_V9.kicad_pcb **
+** Created on 2026-07-29T15:28:48 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 94 DRC violations **
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(76.6500 mm, 88.8000 mm): Footprint F1
+    @(82.0000 mm, 95.0000 mm): Footprint A1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(65.0000 mm, 92.5000 mm): Footprint U3
+    @(82.0000 mm, 95.0000 mm): Footprint A1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(60.0000 mm, 96.5000 mm): Footprint D11
+    @(82.0000 mm, 95.0000 mm): Footprint A1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(48.0000 mm, 98.1000 mm): Footprint L3
+    @(82.0000 mm, 95.0000 mm): Footprint A1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(74.4500 mm, 69.0250 mm): Footprint R22
+    @(82.4000 mm, 72.0000 mm): Footprint J_TC
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(74.4500 mm, 69.0250 mm): Footprint R22
+    @(76.8800 mm, 58.0500 mm): Footprint U1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(85.2500 mm, 100.2000 mm): Footprint J11
+    @(82.0000 mm, 95.0000 mm): Footprint A1
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; error
+    @(80.5700 mm, 102.2000 mm): PTH pad [GND] of J11
+    @(82.0000 mm, 95.0000 mm): Footprint A1
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; error
+    @(80.5700 mm, 98.2000 mm): PTH pad [GND] of J11
+    @(82.0000 mm, 95.0000 mm): Footprint A1
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; error
+    @(80.5700 mm, 97.4000 mm): PTH pad B1 [GND] of J11
+    @(82.0000 mm, 95.0000 mm): Footprint A1
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; error
+    @(81.2700 mm, 97.8000 mm): PTH pad B2 [<no net>] of J11
+    @(82.0000 mm, 95.0000 mm): Footprint A1
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; error
+    @(81.2700 mm, 98.6000 mm): PTH pad B3 [<no net>] of J11
+    @(82.0000 mm, 95.0000 mm): Footprint A1
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; error
+    @(80.5700 mm, 99.0000 mm): PTH pad B4 [VBUS_USB] of J11
+    @(82.0000 mm, 95.0000 mm): Footprint A1
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; error
+    @(81.2700 mm, 99.4000 mm): PTH pad B5 [USB_CC2] of J11
+    @(82.0000 mm, 95.0000 mm): Footprint A1
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; error
+    @(80.5700 mm, 99.8000 mm): PTH pad B6 [<no net>] of J11
+    @(82.0000 mm, 95.0000 mm): Footprint A1
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; error
+    @(80.5700 mm, 100.6000 mm): PTH pad B7 [<no net>] of J11
+    @(82.0000 mm, 95.0000 mm): Footprint A1
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; error
+    @(81.2700 mm, 101.0000 mm): PTH pad B8 [<no net>] of J11
+    @(82.0000 mm, 95.0000 mm): Footprint A1
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; error
+    @(80.5700 mm, 101.4000 mm): PTH pad B9 [VBUS_USB] of J11
+    @(82.0000 mm, 95.0000 mm): Footprint A1
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; error
+    @(81.2700 mm, 101.8000 mm): PTH pad B10 [<no net>] of J11
+    @(82.0000 mm, 95.0000 mm): Footprint A1
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; error
+    @(81.2700 mm, 102.6000 mm): PTH pad B11 [<no net>] of J11
+    @(82.0000 mm, 95.0000 mm): Footprint A1
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; error
+    @(80.5700 mm, 103.0000 mm): PTH pad B12 [GND] of J11
+    @(82.0000 mm, 95.0000 mm): Footprint A1
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; error
+    @(81.7200 mm, 104.4700 mm): PTH pad S1 [GND] of J11
+    @(82.0000 mm, 95.0000 mm): Footprint A1
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; error
+    @(81.7200 mm, 95.9300 mm): PTH pad S2 [GND] of J11
+    @(82.0000 mm, 95.0000 mm): Footprint A1
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; error
+    @(86.4500 mm, 95.9300 mm): PTH pad S3 [GND] of J11
+    @(82.0000 mm, 95.0000 mm): Footprint A1
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; error
+    @(86.4500 mm, 104.4700 mm): PTH pad S4 [GND] of J11
+    @(82.0000 mm, 95.0000 mm): Footprint A1
+[npth_inside_courtyard]: NPTH inside courtyard
+    Local override; error
+    @(69.0000 mm, 79.0000 mm): NPTH pad of 
+    @(76.8800 mm, 58.0500 mm): Footprint U1
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; error
+    @(84.4725 mm, 87.5500 mm): PTH pad 1 [V5EXT_RAW] of J13
+    @(82.0000 mm, 95.0000 mm): Footprint A1
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; error
+    @(84.4725 mm, 92.5500 mm): PTH pad 2 [GND] of J13
+    @(82.0000 mm, 95.0000 mm): Footprint A1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(40.0000 mm, 108.5000 mm): Footprint H3
+    @(82.0000 mm, 95.0000 mm): Footprint A1
+[npth_inside_courtyard]: NPTH inside courtyard
+    Local override; error
+    @(40.0000 mm, 108.5000 mm): NPTH pad of H3
+    @(82.0000 mm, 95.0000 mm): Footprint A1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(65.7500 mm, 88.0500 mm): Footprint D5
+    @(82.0000 mm, 95.0000 mm): Footprint A1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(76.9500 mm, 95.2750 mm): Footprint R13
+    @(82.0000 mm, 95.0000 mm): Footprint A1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(82.4000 mm, 72.0000 mm): Footprint J_TC
+    @(82.0000 mm, 95.0000 mm): Footprint A1
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; error
+    @(88.0000 mm, 79.9000 mm): PTH pad S2 [<no net>] of J_TC
+    @(82.0000 mm, 95.0000 mm): Footprint A1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(82.4000 mm, 72.0000 mm): Footprint J_TC
+    @(74.5000 mm, 73.9000 mm): Footprint R17
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(82.4000 mm, 72.0000 mm): Footprint J_TC
+    @(76.8800 mm, 58.0500 mm): Footprint U1
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; error
+    @(74.5000 mm, 65.1000 mm): PTH pad 1 [TC_P] of J_TC
+    @(76.8800 mm, 58.0500 mm): Footprint U1
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; error
+    @(74.5000 mm, 78.8000 mm): PTH pad 2 [TC_N] of J_TC
+    @(76.8800 mm, 58.0500 mm): Footprint U1
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; error
+    @(88.0000 mm, 64.2000 mm): PTH pad S1 [<no net>] of J_TC
+    @(76.8800 mm, 58.0500 mm): Footprint U1
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; error
+    @(88.0000 mm, 79.9000 mm): PTH pad S2 [<no net>] of J_TC
+    @(76.8800 mm, 58.0500 mm): Footprint U1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(82.4000 mm, 72.0000 mm): Footprint J_TC
+    @(84.5000 mm, 62.5000 mm): Footprint C1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(84.5000 mm, 60.5000 mm): Footprint C2
+    @(76.8800 mm, 58.0500 mm): Footprint U1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(52.0000 mm, 87.5875 mm): Footprint R21
+    @(82.0000 mm, 95.0000 mm): Footprint A1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(48.9000 mm, 87.9250 mm): Footprint Q2
+    @(82.0000 mm, 95.0000 mm): Footprint A1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(72.7500 mm, 93.0000 mm): Footprint R12
+    @(82.0000 mm, 95.0000 mm): Footprint A1
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; error
+    @(71.5000 mm, 87.6500 mm): PTH pad 1 [VBAT] of J12
+    @(82.0000 mm, 95.0000 mm): Footprint A1
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; error
+    @(71.5000 mm, 89.6500 mm): PTH pad 2 [GND] of J12
+    @(82.0000 mm, 95.0000 mm): Footprint A1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(43.5000 mm, 97.0000 mm): Footprint U4
+    @(82.0000 mm, 95.0000 mm): Footprint A1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(82.0000 mm, 95.0000 mm): Footprint A1
+    @(86.9250 mm, 108.9000 mm): Footprint H4
+[npth_inside_courtyard]: NPTH inside courtyard
+    Local override; error
+    @(86.9250 mm, 108.9000 mm): NPTH pad of H4
+    @(82.0000 mm, 95.0000 mm): Footprint A1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(82.0000 mm, 95.0000 mm): Footprint A1
+    @(69.5500 mm, 94.1000 mm): Footprint C15
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(82.0000 mm, 95.0000 mm): Footprint A1
+    @(43.4500 mm, 93.5000 mm): Footprint C18
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; error
+    @(72.5725 mm, 97.1000 mm): PTH pad 1 [VBAT] of J14
+    @(82.0000 mm, 95.0000 mm): Footprint A1
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; error
+    @(72.5725 mm, 102.1000 mm): PTH pad 2 [GND] of J14
+    @(82.0000 mm, 95.0000 mm): Footprint A1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(82.0000 mm, 95.0000 mm): Footprint A1
+    @(60.3000 mm, 89.7500 mm): Footprint C13
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(82.0000 mm, 95.0000 mm): Footprint A1
+    @(68.5500 mm, 97.5000 mm): Footprint C16
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(82.0000 mm, 95.0000 mm): Footprint A1
+    @(52.0000 mm, 92.0000 mm): Footprint D13
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(82.0000 mm, 95.0000 mm): Footprint A1
+    @(63.0000 mm, 96.8000 mm): Footprint R14
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(82.0000 mm, 95.0000 mm): Footprint A1
+    @(54.8000 mm, 87.6375 mm): Footprint R16
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(82.0000 mm, 95.0000 mm): Footprint A1
+    @(43.5000 mm, 101.5000 mm): Footprint C17
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(82.0000 mm, 95.0000 mm): Footprint A1
+    @(54.5000 mm, 100.5000 mm): Footprint D12
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(82.0000 mm, 95.0000 mm): Footprint A1
+    @(39.8500 mm, 98.1500 mm): Footprint C19
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; error
+    @(70.0000 mm, 67.5000 mm): PTH pad 1 [TC_N] of J15
+    @(76.8800 mm, 58.0500 mm): Footprint U1
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; error
+    @(65.0000 mm, 67.5000 mm): PTH pad 2 [TC_P] of J15
+    @(76.8800 mm, 58.0500 mm): Footprint U1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(74.5000 mm, 73.9000 mm): Footprint R17
+    @(76.8800 mm, 58.0500 mm): Footprint U1
+[npth_inside_courtyard]: NPTH inside courtyard
+    Local override; error
+    @(65.5000 mm, 79.0000 mm): NPTH pad of 
+    @(76.8800 mm, 58.0500 mm): Footprint U1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(76.8800 mm, 58.0500 mm): Footprint U1
+    @(84.5000 mm, 62.5000 mm): Footprint C1
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(90.0000 mm, 58.5000 mm): Segment on Edge.Cuts
+    @(87.8000 mm, 104.6700 mm): Segment of J11 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(90.0000 mm, 58.5000 mm): Segment on Edge.Cuts
+    @(90.9500 mm, 95.7300 mm): Segment of J11 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(90.0000 mm, 58.5000 mm): Segment on Edge.Cuts
+    @(89.6475 mm, 64.2500 mm): Segment of J_TC on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(90.0000 mm, 58.5000 mm): Segment on Edge.Cuts
+    @(92.8000 mm, 79.7500 mm): Segment of J_TC on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(39.2000 mm, 55.5000 mm): Segment on Edge.Cuts
+    @(64.8150 mm, 55.5100 mm): Segment of U1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(39.2000 mm, 55.5000 mm): Segment on Edge.Cuts
+    @(88.9450 mm, 55.5100 mm): Segment of U1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(87.0000 mm, 58.5000 mm): Arc on Edge.Cuts
+    @(88.9450 mm, 77.1000 mm): Segment of U1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(72.0000 mm, 64.2500 mm): Segment of J_TC on F.Silkscreen
+    @(64.8150 mm, 77.1000 mm): Segment of U1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(64.8150 mm, 77.1000 mm): Segment of U1 on F.Silkscreen
+    @(78.1000 mm, 79.7500 mm): Segment of J_TC on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(90.0000 mm, 109.2500 mm): Segment of A1 on F.Silkscreen
+    @(87.8000 mm, 104.6700 mm): Segment of J11 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(90.0000 mm, 109.2500 mm): Segment of A1 on F.Silkscreen
+    @(90.9500 mm, 95.7300 mm): Segment of J11 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(70.7090 mm, 65.0150 mm): Segment of J_TC on F.Silkscreen
+    @(70.0000 mm, 67.5000 mm): PTH pad 1 [TC_N] of J15
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(64.8150 mm, 55.5100 mm): Segment of U1 on F.Silkscreen
+    @(65.0000 mm, 67.5000 mm): PTH pad 2 [TC_P] of J15
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(88.9450 mm, 77.1000 mm): Segment of U1 on F.Silkscreen
+    @(88.0000 mm, 64.2000 mm): PTH pad S1 [<no net>] of J_TC
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(86.9000 mm, 107.8500 mm): Reference field of J11
+    @(86.9250 mm, 108.9000 mm): NPTH pad of H4
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(70.0740 mm, 78.3500 mm): Segment of J_TC on F.Silkscreen
+    @(69.0000 mm, 79.0000 mm): NPTH pad of 
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(90.0000 mm, 80.7500 mm): Segment of A1 on F.Silkscreen
+    @(88.0000 mm, 79.9000 mm): PTH pad S2 [<no net>] of J_TC
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(90.0000 mm, 109.2500 mm): Segment of A1 on F.Silkscreen
+    @(86.9250 mm, 108.9000 mm): NPTH pad of H4
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(38.9000 mm, 109.2500 mm): Segment of A1 on F.Silkscreen
+    @(39.8500 mm, 96.6000 mm): Pad 2 [GND] of C19 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(38.9000 mm, 109.2500 mm): Segment of A1 on F.Silkscreen
+    @(40.0000 mm, 108.5000 mm): NPTH pad of H3
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(38.9000 mm, 109.2500 mm): Segment of A1 on F.Silkscreen
+    @(39.8500 mm, 99.7000 mm): Pad 1 [V5BST] of C19 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(44.5000 mm, 109.2500 mm): Segment of A1 on F.Silkscreen
+    @(40.0000 mm, 108.5000 mm): NPTH pad of H3
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning (excluded)
+    @(67.5000 mm, 110.1000 mm): Via [VBAT] on F.Cu - B.Cu
+    Via de contrôle
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning (excluded)
+    @(64.5000 mm, 110.1000 mm): Via [+5V] on F.Cu - B.Cu
+    Via de contrôle
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning (excluded)
+    @(90.0000 mm, 58.5000 mm): Segment on Edge.Cuts
+    @(90.0000 mm, 80.7500 mm): Segment of A1 on F.Silkscreen
+    Débord volontaire-ouverture du capot de blindage
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning (excluded)
+    @(87.0000 mm, 109.0000 mm): Arc on Edge.Cuts
+    @(90.0000 mm, 109.2500 mm): Segment of A1 on F.Silkscreen
+    Débord volontaire-ouverture du capot de blindage
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning (excluded)
+    @(90.0000 mm, 58.5000 mm): Segment on Edge.Cuts
+    @(90.0000 mm, 109.2500 mm): Segment of A1 on F.Silkscreen
+    Débord volontaire-ouverture du capot de blindage
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+    - Footprint not found in libraries
+    - Footprint doesn't match copy in library
+
+** End of Report **

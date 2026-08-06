@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "LN2_Actuator") (type "KiCad") (uri "${KIPRJMOD}/LN2_libs/LN2_Actuator.pretty") (options "") (descr "Empreintes projet LN2 Actuator"))
+)

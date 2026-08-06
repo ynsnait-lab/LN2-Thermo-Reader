@@ -1,0 +1,145 @@
+** Drc report for LN2_Actuator_V8.kicad_pcb **
+** Created on 2026-07-27T08:54:41 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 26 DRC violations **
+[drill_out_of_range]: Taille du trou en dehors de la plage (configuration des contraintes du PCB trou min 0.3000 mm ; réel 0.2800 mm)
+    Rule: netclasse 'Power'; error
+    @(74.9125 mm, 79.2000 mm): Via [GND] sur F.Cu - B.Cu
+[drill_out_of_range]: Taille du trou en dehors de la plage (configuration des contraintes du PCB trou min 0.3000 mm ; réel 0.2800 mm)
+    Rule: netclasse 'Power'; error
+    @(26.0000 mm, 52.3000 mm): Via [GND] sur F.Cu - B.Cu
+[starved_thermal]: Connexion de frein thermique à la zone incomplète (couche F.Cu ; zone nbre min de rayons 2 ; réel 1)
+    Local override; error
+    @(14.0000 mm, 12.0000 mm): Zone 'GND_TOP' [GND] sur F.Cu, priorité 0
+    @(81.4500 mm, 76.8000 mm): Pad A1 [GND] de J11 sur F.Cu
+[starved_thermal]: Connexion de frein thermique à la zone incomplète (couche F.Cu ; zone nbre min de rayons 2 ; réel 1)
+    Local override; error
+    @(14.0000 mm, 12.0000 mm): Zone 'GND_TOP' [GND] sur F.Cu, priorité 0
+    @(81.4500 mm, 71.3000 mm): Pad A12 [GND] de J11 sur F.Cu
+[starved_thermal]: Connexion de frein thermique à la zone incomplète (couche F.Cu ; zone nbre min de rayons 2 ; réel 1)
+    Local override; error
+    @(14.0000 mm, 12.0000 mm): Zone 'GND_TOP' [GND] sur F.Cu, priorité 0
+    @(82.5500 mm, 76.8500 mm): Pad métallisé B12 [GND] de J11
+[starved_thermal]: Connexion de frein thermique à la zone incomplète (couche F.Cu ; zone nbre min de rayons 2 ; réel 1)
+    Local override; error
+    @(14.0000 mm, 12.0000 mm): Zone 'GND_TOP' [GND] sur F.Cu, priorité 0
+    @(82.5500 mm, 71.2500 mm): Pad métallisé B1 [GND] de J11
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(34.4000 mm, 35.7000 mm): Piste [FB_BOOST] sur F.Cu, long. 1.0000 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(77.6000 mm, 79.0000 mm): Piste [USB_CC2] sur F.Cu, long. 1.3000 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(76.4000 mm, 18.7000 mm): Piste [STAT_N] sur F.Cu, long. 1.7000 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(19.7000 mm, 53.3000 mm): Piste [Net-(R14-Pad1)] sur F.Cu, long. 0.1000 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(69.6000 mm, 26.9000 mm): Piste [LED_ERR] sur F.Cu, long. 1.2000 mm
+[hole_to_hole]: Trou percé trop près d'un autre trou (configuration des contraintes du PCB min 0.2495 mm; réel 0.0100 mm)
+    Rule: configuration des contraintes du PCB; warning
+    @(31.0000 mm, 29.0000 mm): Via [GND] sur F.Cu - B.Cu
+    @(31.0000 mm, 29.4500 mm): Via [GND] sur F.Cu - B.Cu
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(39.8000 mm, 108.6000 mm): Segment de A1 sur F.Silkscreen
+    @(30.0000 mm, 88.0000 mm): Texte PCB 'LN2 THERMO-READER V8' surF.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(56.6000 mm, 81.3500 mm): Texte empreinte de A1 (IO35)
+    @(89.0000 mm, 81.4000 mm): Segment de A1 sur F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(54.0600 mm, 81.3500 mm): Texte empreinte de A1 (IO34)
+    @(89.0000 mm, 81.4000 mm): Segment de A1 sur F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(82.0000 mm, 81.3500 mm): Texte empreinte de A1 (VIN)
+    @(89.0000 mm, 81.4000 mm): Segment de A1 sur F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(79.4600 mm, 81.3500 mm): Texte empreinte de A1 (GND)
+    @(89.0000 mm, 81.4000 mm): Segment de A1 sur F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(89.0000 mm, 81.4000 mm): Segment de A1 sur F.Silkscreen
+    @(76.9200 mm, 81.3500 mm): Texte empreinte de A1 (IO13)
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(89.0000 mm, 81.4000 mm): Segment de A1 sur F.Silkscreen
+    @(74.3800 mm, 81.3500 mm): Texte empreinte de A1 (IO12)
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(89.0000 mm, 81.4000 mm): Segment de A1 sur F.Silkscreen
+    @(66.7600 mm, 81.3500 mm): Texte empreinte de A1 (IO26)
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(71.8400 mm, 81.3500 mm): Texte empreinte de A1 (IO14)
+    @(89.0000 mm, 81.4000 mm): Segment de A1 sur F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(89.0000 mm, 81.4000 mm): Segment de A1 sur F.Silkscreen
+    @(64.2200 mm, 81.3500 mm): Texte empreinte de A1 (IO25)
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(89.0000 mm, 81.4000 mm): Segment de A1 sur F.Silkscreen
+    @(61.6800 mm, 81.3500 mm): Texte empreinte de A1 (IO33)
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(82.0000 mm, 108.6500 mm): Texte empreinte de A1 (3V3)
+    @(89.0000 mm, 108.6000 mm): Segment de A1 sur F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(79.4600 mm, 108.6500 mm): Texte empreinte de A1 (GND)
+    @(89.0000 mm, 108.6000 mm): Segment de A1 sur F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(76.9200 mm, 108.6500 mm): Texte empreinte de A1 (IO15)
+    @(89.0000 mm, 108.6000 mm): Segment de A1 sur F.Silkscreen
+
+** Found 7 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(81.4500 mm, 76.8000 mm): Pad A1 [GND] de J11 sur F.Cu
+    @(14.0000 mm, 12.0000 mm): Zone 'GND_TOP' [GND] sur F.Cu, priorité 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(82.5500 mm, 71.2500 mm): Pad métallisé B1 [GND] de J11
+    @(81.4500 mm, 71.3000 mm): Pad A12 [GND] de J11 sur F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(69.6000 mm, 26.9000 mm): Piste [LED_ERR] sur F.Cu, long. 1.2000 mm
+    @(69.0875 mm, 25.0000 mm): Pad 1 [LED_ERR] de R2 sur F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(77.6000 mm, 79.0000 mm): Piste [USB_CC2] sur F.Cu, long. 1.3000 mm
+    @(77.0875 mm, 77.0000 mm): Pad 1 [USB_CC2] de R13 sur F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(76.4000 mm, 18.7000 mm): Piste [STAT_N] sur F.Cu, long. 1.7000 mm
+    @(76.9375 mm, 18.0000 mm): Pad 1 [STAT_N] de D3 sur F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.9125 mm, 34.0000 mm): Pad 2 [FB_BOOST] de R18 sur F.Cu
+    @(34.4000 mm, 35.7000 mm): Piste [FB_BOOST] sur F.Cu, long. 1.0000 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(19.7000 mm, 53.3000 mm): Piste [Net-(R14-Pad1)] sur F.Cu, long. 0.1000 mm
+    @(19.0875 mm, 54.0000 mm): Pad 1 [Net-(R14-Pad1)] de R14 sur F.Cu
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+    - Footprint not found in libraries
+    - Footprint doesn't match copy in library
+
+** End of Report **

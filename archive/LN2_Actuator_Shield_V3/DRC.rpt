@@ -1,0 +1,288 @@
+** Drc report for LN2_Actuator_Shield_V3.kicad_pcb **
+** Created on 2026-07-15T16:05:59 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 72 DRC violations **
+[shorting_items]: Eléments court-circuitant deux nets (nets GND et  RLY_GATE)
+    Local override; error
+    @(100.0625 mm, 93.4500 mm): Pad 2 [GND] de Q1 sur F.Cu
+    @(98.9000 mm, 93.6000 mm): Piste [RLY_GATE] sur F.Cu, long. 1.1500 mm
+[shorting_items]: Eléments court-circuitant deux nets (nets RLY_GATE et  RLY_COIL)
+    Local override; error
+    @(100.0625 mm, 91.5500 mm): Pad 1 [RLY_GATE] de Q1 sur F.Cu
+    @(101.0000 mm, 91.4000 mm): Piste [RLY_COIL] sur F.Cu, long. 2.4042 mm
+[starved_thermal]: Connexion de frein thermique à la zone incomplète (couche F.Cu ; 1 rayons connectés à des ilots isolés)
+    Local override; error
+    @(50.0000 mm, 52.0000 mm): Zone 'GND_TOP' [GND] sur F.Cu, priorité 0
+    @(100.0625 mm, 93.4500 mm): Pad 2 [GND] de Q1 sur F.Cu
+[solder_mask_bridge]: L’ouverture du masque de soudure de dessus relie des éléments de différents nets
+    Rule: configuration largeur min masque de soudure; error
+    @(98.9000 mm, 93.6000 mm): Piste [RLY_GATE] sur F.Cu, long. 1.1500 mm
+    @(100.0625 mm, 93.4500 mm): Pad 2 [GND] de Q1 sur F.Cu
+[solder_mask_bridge]: L’ouverture du masque de soudure de dessus relie des éléments de différents nets
+    Rule: configuration largeur min masque de soudure; error
+    @(101.0000 mm, 91.4000 mm): Piste [RLY_COIL] sur F.Cu, long. 2.4042 mm
+    @(100.0625 mm, 91.5500 mm): Pad 1 [RLY_GATE] de Q1 sur F.Cu
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(53.0000 mm, 52.0000 mm): Segment sur Edge.Cuts
+    @(57.6500 mm, 51.9400 mm): Segment de A1 sur F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(53.0000 mm, 52.0000 mm): Segment sur Edge.Cuts
+    @(57.6500 mm, 58.0000 mm): Segment de A1 sur F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(53.0000 mm, 52.0000 mm): Segment sur Edge.Cuts
+    @(86.1500 mm, 58.0000 mm): Segment de A1 sur F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(53.0000 mm, 52.0000 mm): Segment sur Edge.Cuts
+    @(132.4000 mm, 51.5500 mm): Champ référence de H2
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(53.0000 mm, 55.0000 mm): Arc sur Edge.Cuts
+    @(53.6000 mm, 51.5500 mm): Champ référence de H1
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0.8000 mm; réel 0.7000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(85.3500 mm, 81.9000 mm): Texte PCB 'OK' surF.Silkscreen
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0.8000 mm; réel 0.7000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(92.2000 mm, 80.3000 mm): Texte PCB 'ERR' surF.Silkscreen
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0.8000 mm; réel 0.7000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(94.2000 mm, 98.4000 mm): Texte PCB 'Rgpd' surF.Silkscreen
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0.8000 mm; réel 0.7000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(95.7000 mm, 89.3000 mm): Texte PCB 'Rg' surF.Silkscreen
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0.8000 mm; réel 0.7000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(96.2000 mm, 102.5000 mm): Texte PCB 'RELAIS: DRIVER = Q1,Rg,Rgpd,DRLY' surF.Silkscreen
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0.8000 mm; réel 0.7000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(96.2000 mm, 104.0000 mm): Texte PCB 'DIRECT = RDIR seul' surF.Silkscreen
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0.8000 mm; réel 0.7000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(101.0000 mm, 95.4000 mm): Texte PCB 'Q1' surF.Silkscreen
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0.8000 mm; réel 0.7000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(102.5000 mm, 97.1000 mm): Texte PCB '5V' surF.Silkscreen
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0.8000 mm; réel 0.7000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(104.8000 mm, 86.8000 mm): Texte PCB 'RDIR' surF.Silkscreen
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0.8000 mm; réel 0.7000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(109.0000 mm, 100.2000 mm): Texte PCB '5V' surF.Silkscreen
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0.8000 mm; réel 0.7000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(112.8000 mm, 93.3000 mm): Texte PCB 'DRLY' surF.Silkscreen
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0.8000 mm; réel 0.7000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(114.0000 mm, 100.2000 mm): Texte PCB 'GND' surF.Silkscreen
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0.8000 mm; réel 0.7000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(119.0000 mm, 100.2000 mm): Texte PCB 'CTRL' surF.Silkscreen
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0.8000 mm; réel 0.6000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(85.5500 mm, 95.5000 mm): Texte empreinte de A1 (VIN)
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0.8000 mm; réel 0.6000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(85.5500 mm, 92.9600 mm): Texte empreinte de A1 (GND)
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0.8000 mm; réel 0.6000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(85.5500 mm, 90.4200 mm): Texte empreinte de A1 (IO13)
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0.8000 mm; réel 0.6000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(85.5500 mm, 87.8800 mm): Texte empreinte de A1 (IO12)
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0.8000 mm; réel 0.6000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(85.5500 mm, 85.3400 mm): Texte empreinte de A1 (IO14)
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0.8000 mm; réel 0.6000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(85.5500 mm, 80.2600 mm): Texte empreinte de A1 (IO26)
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0.8000 mm; réel 0.6000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(85.5500 mm, 77.7200 mm): Texte empreinte de A1 (IO25)
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0.8000 mm; réel 0.6000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(85.5500 mm, 75.1800 mm): Texte empreinte de A1 (IO33)
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0.8000 mm; réel 0.6000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(85.5500 mm, 70.1000 mm): Texte empreinte de A1 (IO35)
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0.8000 mm; réel 0.6000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(85.5500 mm, 67.5600 mm): Texte empreinte de A1 (IO34)
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0.8000 mm; réel 0.6000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(58.2500 mm, 95.5000 mm): Texte empreinte de A1 (3V3)
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0.8000 mm; réel 0.6000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(58.2500 mm, 92.9600 mm): Texte empreinte de A1 (GND)
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0.8000 mm; réel 0.6000 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(58.2500 mm, 90.4200 mm): Texte empreinte de A1 (IO15)
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(106.3800 mm, 100.6000 mm): Segment de J2 sur F.Silkscreen
+    @(109.0000 mm, 100.2000 mm): Texte PCB '5V' surF.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(106.3800 mm, 100.6000 mm): Segment de J2 sur F.Silkscreen
+    @(114.0000 mm, 100.2000 mm): Texte PCB 'GND' surF.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(106.3800 mm, 95.7000 mm): Segment de J2 sur F.Silkscreen
+    @(114.0000 mm, 95.3000 mm): Texte PCB 'J2' surF.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(119.0000 mm, 100.2000 mm): Texte PCB 'CTRL' surF.Silkscreen
+    @(106.3800 mm, 100.6000 mm): Segment de J2 sur F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(125.4000 mm, 67.0000 mm): Texte PCB '-' surF.Silkscreen
+    @(125.4000 mm, 67.0000 mm): Texte empreinte de J_TC (-)
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(125.4000 mm, 73.4000 mm): Texte PCB '+' surF.Silkscreen
+    @(125.4000 mm, 73.4000 mm): Texte empreinte de J_TC (+)
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(110.4400 mm, 92.0000 mm): Segment de D_RLY sur F.Silkscreen
+    @(114.0000 mm, 91.6800 mm): Champ référence de J2
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(93.9350 mm, 86.5400 mm): Segment de U1 sur F.Silkscreen
+    @(94.2300 mm, 87.1000 mm): Champ référence de C1
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(93.9350 mm, 64.9500 mm): Segment de U1 sur F.Silkscreen
+    @(94.2300 mm, 87.1000 mm): Champ référence de C1
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(93.9350 mm, 86.5400 mm): Segment de U1 sur F.Silkscreen
+    @(104.8000 mm, 86.8000 mm): Texte PCB 'RDIR' surF.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(106.0000 mm, 82.0000 mm): Champ référence de U1
+    @(106.0000 mm, 82.0000 mm): Texte PCB 'U1' surF.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(88.2000 mm, 100.0000 mm): Texte empreinte de A1 (* broche 1 = VIN *)
+    @(86.1500 mm, 103.5000 mm): Segment de A1 sur F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(85.5500 mm, 95.5000 mm): Texte empreinte de A1 (VIN)
+    @(86.1500 mm, 103.5000 mm): Segment de A1 sur F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(86.1500 mm, 103.5000 mm): Segment de A1 sur F.Silkscreen
+    @(85.5500 mm, 92.9600 mm): Texte empreinte de A1 (GND)
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(66.0000 mm, 103.5520 mm): Champ référence de TP1
+    @(57.6500 mm, 103.5000 mm): Segment de A1 sur F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(72.0000 mm, 103.5520 mm): Champ référence de TP2
+    @(57.6500 mm, 103.5000 mm): Segment de A1 sur F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(101.0000 mm, 90.1000 mm): Champ référence de Q1
+    @(99.6500 mm, 91.0000 mm): Champ référence de Rg
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(85.5500 mm, 90.4200 mm): Texte empreinte de A1 (IO13)
+    @(86.1500 mm, 103.5000 mm): Segment de A1 sur F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(85.5500 mm, 87.8800 mm): Texte empreinte de A1 (IO12)
+    @(86.1500 mm, 103.5000 mm): Segment de A1 sur F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(86.1500 mm, 103.5000 mm): Segment de A1 sur F.Silkscreen
+    @(85.8500 mm, 83.5000 mm): Champ référence de D1
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(85.5500 mm, 85.3400 mm): Texte empreinte de A1 (IO14)
+    @(86.1500 mm, 103.5000 mm): Segment de A1 sur F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(89.1500 mm, 79.9000 mm): Champ référence de R1
+    @(88.7900 mm, 79.6600 mm): Segment de D2 sur F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(86.1500 mm, 103.5000 mm): Segment de A1 sur F.Silkscreen
+    @(85.5500 mm, 80.2600 mm): Texte empreinte de A1 (IO26)
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(86.1500 mm, 103.5000 mm): Segment de A1 sur F.Silkscreen
+    @(85.5500 mm, 77.7200 mm): Texte empreinte de A1 (IO25)
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(88.1000 mm, 80.6600 mm): Champ référence de D2
+    @(89.1500 mm, 79.9000 mm): Champ référence de R1
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(88.1000 mm, 80.6600 mm): Champ référence de D2
+    @(88.2350 mm, 79.6729 mm): Segment de R1 sur F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(57.6500 mm, 103.5000 mm): Segment de A1 sur F.Silkscreen
+    @(58.2500 mm, 92.9600 mm): Texte empreinte de A1 (GND)
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(57.6500 mm, 103.5000 mm): Segment de A1 sur F.Silkscreen
+    @(58.2500 mm, 95.5000 mm): Texte empreinte de A1 (3V3)
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(57.6500 mm, 103.5000 mm): Segment de A1 sur F.Silkscreen
+    @(58.2500 mm, 90.4200 mm): Texte empreinte de A1 (IO15)
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(85.5500 mm, 75.1800 mm): Texte empreinte de A1 (IO33)
+    @(86.1500 mm, 103.5000 mm): Segment de A1 sur F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(86.1500 mm, 103.5000 mm): Segment de A1 sur F.Silkscreen
+    @(85.5500 mm, 70.1000 mm): Texte empreinte de A1 (IO35)
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(85.5500 mm, 67.5600 mm): Texte empreinte de A1 (IO34)
+    @(86.1500 mm, 103.5000 mm): Segment de A1 sur F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(114.0000 mm, 91.6800 mm): Champ référence de J2
+    @(114.4500 mm, 91.0000 mm): Pad 2 [RLY_COIL] de D_RLY sur F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(99.6500 mm, 91.0000 mm): Champ référence de Rg
+    @(100.0625 mm, 91.5500 mm): Pad 1 [RLY_GATE] de Q1 sur F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(89.1500 mm, 79.9000 mm): Champ référence de R1
+    @(89.7500 mm, 79.7225 mm): Pad 2 [Net-(D2-A)] de D2 sur F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(88.1000 mm, 80.6600 mm): Champ référence de D2
+    @(87.5000 mm, 80.8125 mm): Pad 2 [Net-(D1-A)] de R1 sur F.Cu
+
+** Found 2 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(101.0000 mm, 91.4000 mm): Piste [RLY_COIL] sur F.Cu, long. 2.4042 mm
+    @(101.9375 mm, 92.5000 mm): Pad 3 [RLY_COIL] de Q1 sur F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(98.9000 mm, 93.6000 mm): Piste [RLY_GATE] sur F.Cu, long. 1.1500 mm
+    @(100.0625 mm, 91.5500 mm): Pad 1 [RLY_GATE] de Q1 sur F.Cu
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
