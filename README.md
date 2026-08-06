@@ -89,10 +89,9 @@ Ces trois sorties sont à drain ouvert : elles sont tirées au +3V3 par des rés
 
 | Document | Pour quoi |
 |---|---|
-| `docs/V1.9.2_Versioning_et_Conception.md` | Ce qui a changé, et pourquoi, version après version |
+| `docs/V1.9.2_Versioning_et_Conception.md` | Comment la carte est faite et pourquoi — généalogie V1 → V1.9.2, audit fonctionnel avant fabrication |
 | `docs/V1.9.2_Plan_Mise_en_Service.md` | Procédure de première mise sous tension, point de mesure par point de mesure |
 | `docs/V1.9.2_REX_Retour_Experience.md` | Ce que ce projet m'a appris, erreurs comprises |
-| `docs/Audit_Fonctionnel_V1.9.2_avant_fabrication.md` | Vérification broche par broche avant lancement en fabrication |
 | `hardware/LN2_Thermo_V1.9.2/Datasheet/00_INDEX_Datasheets.md` | Index des datasheets, avec les valeurs vérifiées à la source |
 
 ---
