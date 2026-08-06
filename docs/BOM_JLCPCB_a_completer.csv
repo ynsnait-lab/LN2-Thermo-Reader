@@ -1,0 +1,26 @@
+﻿Designator,Comment,Footprint,Qty,LCSC Part #,Remarque
+C20,220uF/6.3V,CP_Poly_7343,1,,RISQUE D'ABSENCE - sinon soudure manuelle
+C1,100nF,C_0805_2012Metric,1,,Basic attendu
+C2,10uF,C_0805_2012Metric,1,,Basic attendu
+"C15,C16",4.7uF/16V,C_0805_2012Metric,2,,Basic attendu
+"C13,C17,C18,C19",22uF/25V,C_1210_3225Metric,4,,a verifier - 1210 moins courant en Basic
+D5,SMAJ5.0A,D_SMA,1,,probablement Extended
+"D11,D12,D13,D14",SS34,D_SMA,4,,probablement Extended
+F1,1.1A/33V,Fuse_1812,1,,RISQUE D'ABSENCE - sinon soudure manuelle
+D3,ORANGE_CHG,LED_0805_2012Metric,1,,verifier la COULEUR exacte
+D2,ROUGE,LED_0805_2012Metric,1,,verifier la COULEUR exacte
+D1,VERT,LED_0805_2012Metric,1,,verifier la COULEUR exacte
+D4,VERTE_PWR,LED_0805_2012Metric,1,,verifier la COULEUR exacte
+L3,1uH,L_4040,1,,le boitier doit correspondre exactement
+R21,0R,R_0805_2012Metric,1,,Basic attendu (prendre 1% partout)
+"R16,R17",100K,R_0805_2012Metric,2,,Basic attendu (prendre 1% partout)
+R19,100K/1%,R_0805_2012Metric,1,,Basic attendu (prendre 1% partout)
+R22,10K,R_0805_2012Metric,1,,Basic attendu (prendre 1% partout)
+"R15,R20",1K,R_0805_2012Metric,2,,Basic attendu (prendre 1% partout)
+"R1,R2",330R,R_0805_2012Metric,2,,Basic attendu (prendre 1% partout)
+R14,4.02K/1%,R_0805_2012Metric,1,,Basic attendu (prendre 1% partout)
+"R12,R13",5.1K,R_0805_2012Metric,2,,Basic attendu (prendre 1% partout)
+R18,806K/1%,R_0805_2012Metric,1,,Basic attendu (prendre 1% partout)
+Q2,AO3401A,SOT-23,1,,souvent Basic
+U3,MCP73831T-2ACI/OT,SOT-23-5,1,,Extended attendu
+U4,TPS61023DRLR,SOT-563,1,,Extended - VERIFIER LE STOCK EN PRIORITE

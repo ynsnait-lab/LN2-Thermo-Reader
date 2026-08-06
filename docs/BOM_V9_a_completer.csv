@@ -1,0 +1,37 @@
+Section,Designators,Valeur,Empreinte,Qte,Face,LCSC Part #,Priorite,Remarque
+CMS,U4,TPS61023DRLR,SOT-563,1,top,,1 - CRITIQUE,VERIFIER LE STOCK EN PREMIER - sans lui la commande est bloquee. Pas 0.5mm : c'est LA piece qui justifie l'assemblage
+CMS,U3,MCP73831T-2ACI/OT,SOT-23-5,1,top,,2 - important,Extended attendu. 2e piece la plus delicate a la main
+CMS,C20,220uF/6.3V,CP_Poly_7343,1,bottom,,3 - risque,Polymere alu. Choix restreint chez JLCPCB - si absent : soudure manuelle facile (gros boitier)
+CMS,F1,1.1A/33V,Fuse_1812,1,top,,3 - risque,PPTC 1.1A hold / 2.2A trip / 33V. Si absent : soudure manuelle
+CMS,L3,1uH,L_4040,1,top,,4,XGL4020-102ME ou equivalent. Isat >= 5A. VERIFIER QUE LES PADS CORRESPONDENT
+CMS,Q2,AO3401A,SOT-23,1,top,,4,PMOS -30V/-4A. Souvent Basic. ATTENTION ROTATION
+CMS,D5,SMAJ5.0A,D_SMA,1,top,,4,TVS unidirectionnelle standoff 5.0V. Probablement Extended
+CMS,"D11,D12,D13,D14",SS34,D_SMA,4,top,,4,Schottky 40V/3A. Probablement Extended
+CMS,"D1,D4",LED VERTE,LED_0805_2012Metric,2,bottom,,5,D1 = LED_OK / D4 = LED_PWR. PRECISER LA COULEUR - sinon 4 LED identiques
+CMS,D2,LED ROUGE,LED_0805_2012Metric,1,bottom,,5,LED_ERR. PRECISER LA COULEUR
+CMS,D3,LED ORANGE,LED_0805_2012Metric,1,bottom,,5,LED_CHG (STAT du MCP73831). PRECISER LA COULEUR
+CMS,"C13,C17,C18,C19",22uF/25V,C_1210_3225Metric,4,top,,6,C17 = entree boost / C18-C19 = sortie boost / C13 = entree V5EXT. 1210 moins courant en Basic
+CMS,"C15,C16",4.7uF/16V,C_0805_2012Metric,2,top,,7,VCHG et VBAT autour du chargeur. Basic attendu
+CMS,C1,100nF,C_0805_2012Metric,1,top,,7,Decouplage 3V3 du module MAX. Basic attendu
+CMS,C2,10uF,C_0805_2012Metric,1,top,,7,Reservoir local 3V3. Basic attendu
+CMS,R18,806K 1%,R_0805_2012Metric,1,top,,7,Contre-reaction boost - VALEUR CRITIQUE (fixe le 5.44V). 1% obligatoire
+CMS,R19,100K 1%,R_0805_2012Metric,1,top,,7,Contre-reaction boost - VALEUR CRITIQUE. 1% obligatoire
+CMS,R14,4.02K 1%,R_0805_2012Metric,1,top,,7,Programme le courant de charge a 249mA - VALEUR CRITIQUE. 1% obligatoire
+CMS,"R12,R13",5.1K,R_0805_2012Metric,2,top,,7,Rd USB-C - UNE PAR BROCHE CC. Jamais reliees entre elles
+CMS,R22,10K,R_0805_2012Metric,1,bottom,,7,Serie vers EN du boost (diviseur avec R17)
+CMS,"R16,R17",100K,R_0805_2012Metric,2,"top,bottom",,7,R16 = grille Q2 / R17 = rappel EN_BOOST. Prendre du 1% partout
+CMS,"R1,R2",330R,R_0805_2012Metric,2,bottom,,7,Limitation LED OK et ERR
+CMS,"R15,R20",1K,R_0805_2012Metric,2,bottom,,7,Limitation LED CHG et PWR
+CMS,R21,0R,R_0805_2012Metric,1,top,,7,Pont de configuration grille Q2
+TRAVERSANT - a poser soi-meme,A1,Support ESP32 DevKit V1 30 br,2 x barrette femelle 1x15 pas 2.54,1,top,,MONTAGE,SOUDER AVEC L'ESP32 ENFICHE COMME GABARIT - non sous-traitable. Entraxe rangees 22.86mm
+TRAVERSANT - a poser soi-meme,U1,Support module MAX31856,barrette femelle 1x9 pas 2.54,1,top,,MONTAGE,SOUDER AVEC LE MODULE ENFICHE COMME GABARIT
+TRAVERSANT - a poser soi-meme,J_TC,Omega PCC-SMP-K-5,OMEGA_PCC-SMP-K-5,1,top,,ACHAT DIRECT,Embase thermocouple type K - PAS au catalogue JLCPCB. Achat Omega ou SparkFun PRD-13612
+TRAVERSANT - a poser soi-meme,J11,Wurth 632723300011,USB-C 24br + blindage,1,top,,ACHAT DIRECT,WR-COM USB 3.1 Type-C - compatible carte 1.6mm. Verifier si dispo LCSC
+TRAVERSANT - a poser soi-meme,"J13,J14,J15",Phoenix MKDS 1.5/2-5.08,TerminalBlock 2 pts pas 5.08,3,bottom / top,,ACHAT DIRECT,J13 = entree 5V / J14 = batterie / J15 = raccord thermocouple vers module. Equivalent generique 5.08mm acceptable
+TRAVERSANT - a poser soi-meme,J12,JST S2B-PH-K-S,JST_PH_S2B,1,bottom,,CATALOGUE OK,Connecteur accu 1S - courant chez JLCPCB. Verifier detrompeur : 1 = BAT+
+EXCLU,"TP1,TP2,TP3,TP4,TP5",Point de test,TestPoint_Pad_D1.5mm,5,bottom,,-,exclude_from_bom + exclude_from_pos_files : DEJA FAIT
+EXCLU,"H3,H4,H5",Trou de fixation M3,MountingHole_3.2mm,3,top,,-,exclude_from_bom + exclude_from_pos_files : DEJA FAIT
+EXCLU,"H6,H7,H8 (a nommer)",Trous de passage / entretoise,NPTH 2.7mm,3,top,,-,A FAIRE : donner une reference + cocher les 2 exclusions. Sinon 3 composants fantomes dans le CPL
+HORS CARTE,-,Accu Li-ion 1S PROTEGE (PCM),-,1,-,,ACHAT DIRECT,>= 1000mAh. Le PCM est OBLIGATOIRE - la carte ne protege pas contre l'inversion ni la sous-tension
+HORS CARTE,-,ESP32 DevKit V1 30 broches USB-C,-,1,-,,ACHAT DIRECT,Version WROOM-32U + antenne SMA deportee recommandee (capot blinde 3 faces)
+HORS CARTE,-,Module Adafruit MAX31856 (3263),-,1,-,,ACHAT DIRECT,Alimente en 3V3 - JAMAIS en 5V (les adaptateurs de niveau se referencent sur VIN)
