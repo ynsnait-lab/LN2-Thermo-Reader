@@ -8615,7 +8615,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "C_0805_2012Metric"
+	(footprint "LN2_Actuator:C_0805_2012Metric"
 		(layer "B.Cu")
 		(uuid "0bea8981-2ce2-47fb-9d59-b0168289b065")
 		(at 57.6 105.3 180)
@@ -8647,26 +8647,24 @@
 		)
 		(property "Datasheet" ""
 			(at 0 0 0)
-			(layer "B.Fab")
+			(layer "F.Fab")
 			(hide yes)
-			(uuid "96262149-0bfa-4440-abf9-fbb8ab18c7d4")
+			(uuid "e245035d-55c7-4662-877d-d7933ca67037")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify mirror)
 			)
 		)
 		(property "Description" ""
 			(at 0 0 0)
-			(layer "B.Fab")
+			(layer "F.Fab")
 			(hide yes)
-			(uuid "6aa0e11b-ac11-4970-900d-b5cc8dad575f")
+			(uuid "a9879593-e71d-47cc-b391-b630c811e9a0")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify mirror)
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
@@ -8680,6 +8678,32 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "LCSC" "C49678"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7b2bfc25-1cac-433a-9864-540d1ad21202")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cb675751-2c41-49cb-b44c-e51e88c3740a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/4981febd-cd70-55d4-85c7-a8a2dc10e370/9d9606c9-25b8-4d05-92e7-7b8b120db92d")
@@ -11475,7 +11499,7 @@
 			)
 		)
 	)
-	(footprint "R_0805_2012Metric"
+	(footprint "LN2_Actuator:R_0805_2012Metric"
 		(layer "B.Cu")
 		(uuid "9773e335-6611-4155-8168-dc89c6995ba0")
 		(at 60.8 105.3 180)
@@ -11509,7 +11533,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "b26cb510-65fb-4c9e-9e47-d350280c3b86")
+			(uuid "dbcde645-24dd-4ce3-94f0-5acb3e119e74")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11521,7 +11545,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "3d4f1a27-fca7-4de2-a48e-3555bc38a0b7")
+			(uuid "edc19967-70e7-438c-8ca4-87fb67848543")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11534,6 +11558,34 @@
 			(layer "B.SilkS")
 			(hide yes)
 			(uuid "1e38b5cf-5d73-4093-8e63-ad5a516e6409")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C17514"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c8e366fa-6234-42a5-8a75-945014e81b3f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "0805W8F1004T5E"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "027601bb-122c-4941-83a4-bcf1928940d2")
 			(effects
 				(font
 					(size 1 1)
@@ -15156,7 +15208,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "R_0805_2012Metric"
+	(footprint "LN2_Actuator:R_0805_2012Metric"
 		(layer "B.Cu")
 		(uuid "ff946243-f88c-4b4a-83a4-eca2f6b1429e")
 		(at 64 105.3 180)
@@ -15190,7 +15242,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "d4193c94-dd3b-417e-9e92-a78979b59117")
+			(uuid "36a9012c-00ba-48ef-94b7-cf4657f12e46")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15202,7 +15254,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "9b3ad279-3676-4111-adaa-6bc250575f07")
+			(uuid "a4c717a0-8f39-4aad-b6c3-acffbd670909")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15215,6 +15267,34 @@
 			(layer "B.SilkS")
 			(hide yes)
 			(uuid "ab9311ab-0ad1-4060-a306-893052131f3e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C17514"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "01725749-a582-4689-96b1-0d03876ad1e2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "0805W8F1004T5E"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "77212f4b-503a-4880-a112-452ec3c18c87")
 			(effects
 				(font
 					(size 1 1)
