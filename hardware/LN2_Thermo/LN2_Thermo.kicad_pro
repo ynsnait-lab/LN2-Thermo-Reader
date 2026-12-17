@@ -82,10 +82,6 @@
           "U1 : les broches TC+/TC- sont le bornier du module Adafruit, raccordé par fils à J2, pas des pastilles de la carte"
         ],
         [
-          "net_conflict|76880000|58050000|d5b64c7c-7caa-53d7-a4c3-54f6c9821a3a|00000000-0000-0000-0000-000000000000",
-          "U1 : les broches TC+/TC- sont le bornier du module Adafruit, raccordé par fils à J2, pas des pastilles de la carte"
-        ],
-        [
           "net_conflict|85250000|100200000|39ad9279-f7bb-4106-9ee8-bd712159134a|00000000-0000-0000-0000-000000000000",
           "J4 : la broche GND1 du symbole correspond aux pattes de blindage S1 à S4, déjà à la masse"
         ],
