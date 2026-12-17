@@ -1,5 +1,4 @@
 (fp_lib_table
   (version 7)
   (lib (name "LN2_Actuator")(type "KiCad")(uri "${KIPRJMOD}/LN2_libs/LN2_Actuator.pretty")(options "")(descr "Empreintes propres au projet"))
-  (lib (name "632723300011")(type "KiCad")(uri "${KIPRJMOD}/LN2_libs/632723300011")(options "")(descr "USB-C Würth (J4)"))
 )

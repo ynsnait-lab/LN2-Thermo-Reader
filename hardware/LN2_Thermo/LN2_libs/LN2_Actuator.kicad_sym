@@ -11,7 +11,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "J11"
+		(property "Reference" "J"
 			(at 0 16.51 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45,7 +45,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail-pdf/2137160001?display=pdf"
+		(property "Datasheet" ""
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -68,7 +68,7 @@
 				(justify bottom)
 			)
 		)
-		(property "MPN" "CIE USBTC127 / USB C-1020-2493N (RS 895-0556)"
+		(property "DigiKey_Part_Number" "732-9618-1-ND"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -77,9 +77,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify bottom)
 			)
 		)
-		(property "Note_Montage" "USB-C DEDIE a l'alimentation/charge de la carte (pas de data). 5,1k sur CC1/CC2 = sink 5 V. Datasheet : VBUS 5 A, GND 1,25 A PAR BROCHE -> VBUS sur B4/B9 (traversants) et les 4 GND en parallele. L'USB-C de l'ESP32 reste dedie au flash/debug."
+		(property "SnapEDA_Link" "https://www.snapeda.com/parts/632723300011/W%25C3%25BCrth+Elektronik+Midcom/view-part/?ref=snap"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88,6 +89,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify bottom)
 			)
 		)
 		(property "MF" "Würth Elektronik"
@@ -114,43 +116,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Price" "None"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
 		(property "Check_prices" "https://www.snapeda.com/parts/632723300011/W%25C3%25BCrth+Elektronik+Midcom/view-part/?ref=eda"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Availability" "In Stock"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "SnapEDA_Link" "https://www.snapeda.com/parts/632723300011/W%25C3%25BCrth+Elektronik+Midcom/view-part/?ref=snap"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -172,53 +138,6 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
-			)
-		)
-		(property "MFR_NAME" "Molex"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MANUFACTURER_PART_NUMBER" "632723300011"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "DigiKey_Part_Number" "732-9618-1-ND"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Sim.Library" ".\\"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
 			)
 		)
 		(symbol "632723300011_0_0"
@@ -1924,8 +1843,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "A"
-			(at 0 22.86 0)
+		(property "Reference" "A1"
+			(at 0 24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1935,7 +1854,7 @@
 			)
 		)
 		(property "Value" "ESP32_DevKitV1_30"
-			(at 0 -22.86 0)
+			(at 0 -24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1966,7 +1885,28 @@
 				)
 			)
 		)
-		(property "Description" "ESP32 DevKit V1 Type-C, 30 broches (2x15), entraxe 22.86mm - brochage releve sur la carte"
+		(property "Description" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "ESP32-DevKitV1-TypeC-30P"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note_Montage" "Souder les 2 barrettes femelles 1x15 pas 2,54 (entraxe 22,86 mm) AVEC l'ESP32 enfiche dessus, qui sert de gabarit. Son USB-C affleure la tranche droite. WiFi : preferer la variante WROOM-32U + antenne SMA deportee a travers le panneau droit (le capot de blindage etouffe l'antenne imprimee)."
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1991,7 +1931,7 @@
 			)
 		)
 		(symbol "ESP32_DevKitV1_30_1_1"
-			(pin power_out line
+			(pin passive line
 				(at -16.51 17.78 0)
 				(length 3.81)
 				(name "VIN"

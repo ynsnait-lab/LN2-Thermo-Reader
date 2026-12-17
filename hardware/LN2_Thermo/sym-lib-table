@@ -2,5 +2,4 @@
   (version 7)
   (lib (name "LN2_Actuator")(type "KiCad")(uri "${KIPRJMOD}/LN2_libs/LN2_Actuator.kicad_sym")(options "")(descr "Symboles propres au projet"))
   (lib (name "LN2_power")(type "KiCad")(uri "${KIPRJMOD}/LN2_libs/LN2_power.kicad_sym")(options "")(descr "Symboles d'alimentation du projet"))
-  (lib (name "632723300011")(type "KiCad")(uri "${KIPRJMOD}/LN2_libs/632723300011/632723300011.kicad_sym")(options "")(descr "USB-C Würth (J4)"))
 )
