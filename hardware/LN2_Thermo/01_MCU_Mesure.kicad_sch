@@ -3910,7 +3910,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "IO26 / IO27 restent libres : l'etage relais de la V4 n'existe pas\nsur cette carte « lecteur de temperature »."
+	(text "Broches libres : IO14, IO25, IO26, IO27, IO32, IO33, IO34, IO36 (VP), IO39 (VN).\nIO2 et IO12 (strapping) et RX0/TX0 (UART du DevKit) volontairement non utilisees."
 		(exclude_from_sim no)
 		(at 18.288 176.784 0)
 		(effects
@@ -3932,7 +3932,7 @@
 		)
 		(uuid "1a0a086a-c9cf-53b5-b1e7-e42d3fe1b611")
 	)
-	(text "Thermocouple type K a fiche plate miniature enfichee dans l'embase PCC-SMP-K.\nFLT -> IO34 et DRDY -> IO35 : diagnostic defaut / donnee prete.\nZONE ISOTHERME : embase et module cote a cote, loin des convertisseurs."
+	(text "Thermocouple type K a fiche plate miniature enfichee dans l'embase PCC-SMP-K.\nFLT -> IO22 et DRDY -> IO21 : diagnostic defaut / donnee prete.\nZONE ISOTHERME : embase et module cote a cote, loin des convertisseurs."
 		(exclude_from_sim no)
 		(at 152 124 0)
 		(effects
@@ -4000,7 +4000,7 @@
 		)
 		(uuid "7eb22914-b99f-4d4b-914c-cad6c7ba1e10")
 	)
-	(text "Matrice de cablage inspiréé LN2Actuator sur DEWAR :\nVIN->3V3   GND->GND   SCK->IO14   SDO/MISO->IO12   SDI/MOSI->IO13   CS->IO15\nFLT->IO34   DRDY->IO35   |   LED : OK=IO25 / ERR=IO33"
+	(text "Cablage ESP32 V1.9.3 (impose par le cuivre de la carte) :\nMAX31856 : VIN->3V3   GND->GND   SCK->IO4   SDO/MISO->IO23   SDI/MOSI->IO15   CS->IO13   FLT->IO22   DRDY->IO21\nLED : OK=IO5 / ERR=IO18   |   chargeur : STAT1=IO17   STAT2=IO16   PG=IO19   |   VBAT_SENSE=IO35"
 		(exclude_from_sim no)
 		(at 18.288 190.246 0)
 		(effects
@@ -4045,7 +4045,7 @@
 		)
 		(uuid "a63e30c4-35de-51a3-8f37-9d51940ad85b")
 	)
-	(text "verte IO25 = OK\nrouge IO33 = DEFAUT"
+	(text "verte IO5 = OK\nrouge IO18 = DEFAUT"
 		(exclude_from_sim no)
 		(at 26.24 118 0)
 		(effects
@@ -5949,8 +5949,7 @@
 			)
 		)
 	)
-	(text "Mesure batterie : VBAT/2 sur IO35 (ADC1_CH7)
-4,2 V donne 2,1 V ; courant de pont 2 uA"
+	(text "Mesure batterie : VBAT/2 sur IO35 (ADC1_CH7)\n4,2 V donne 2,1 V ; courant de pont 2 uA"
 		(exclude_from_sim no)
 		(at 106.68 110.49 0)
 		(effects
