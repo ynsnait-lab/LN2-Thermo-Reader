@@ -4767,7 +4767,7 @@
 				)
 			)
 		)
-		(property "Note_Montage" "Souder les 2 barrettes femelles 1x15 pas 2,54 (entraxe 22,86 mm) AVEC l'ESP32 enfiche dessus, qui sert de gabarit. Son USB-C affleure la tranche droite. WiFi : preferer la variante WROOM-32U + antenne SMA deportee a travers le panneau droit (le capot de blindage etouffe l'antenne imprimee)."
+		(property "Note_Montage" "Souder les 2 barrettes femelles 1x15 pas 2,54 (entraxe 25,4 mm, VIN et 3V3 cote USB-C) AVEC l'ESP32 enfiche dessus, qui sert de gabarit. Son USB-C affleure la tranche droite. WiFi : preferer la variante WROOM-32U + antenne SMA deportee a travers le panneau droit (le capot de blindage etouffe l'antenne imprimee)."
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8706,6 +8706,20 @@
 				)
 			)
 		)
+		(property "Note_Montage" "Condensateur du pont batterie : avec 500 kohm de source, il fournit le courant d'echantillonnage de l'ADC (IO35) et filtre le bruit."
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "56703327-cdd7-4dd0-903d-b304e50800e2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/4981febd-cd70-55d4-85c7-a8a2dc10e370/9d9606c9-25b8-4d05-92e7-7b8b120db92d")
 		(sheetname "/MCU & Mesure TC/")
 		(sheetfile "01_MCU_Mesure.kicad_sch")
@@ -8875,12 +8889,12 @@
 				(justify mirror)
 			)
 		)
-		(property "Note_Montage" "Diviseur FB, branche basse (<= 300k impose par la datasheet TI)."
+		(property "Note_Montage" "Resistance serie de la LED rouge D1 (defaut), pilotee par IO18."
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "3cb8f522-6345-40f8-a8a7-82f521bd7a30")
+			(uuid "53a90327-84b1-4a17-82ca-0b81489e63d9")
 			(effects
 				(font
 					(size 1 1)
@@ -11594,6 +11608,20 @@
 				(justify mirror)
 			)
 		)
+		(property "Note_Montage" "Pont de mesure batterie, branche basse (VBAT_SENSE -> GND). Meme valeur que R17 : VBAT_SENSE = VBAT / 2, soit 2,1 V a 4,2 V."
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "9e188426-584d-4886-890c-a3f6badcc3a9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/4981febd-cd70-55d4-85c7-a8a2dc10e370/5879a612-e4f1-4470-92ab-7f0e058dce97")
 		(sheetname "/MCU & Mesure TC/")
 		(sheetfile "01_MCU_Mesure.kicad_sch")
@@ -13952,12 +13980,12 @@
 				(justify mirror)
 			)
 		)
-		(property "Note_Montage" "Diviseur FB, branche basse (<= 300k impose par la datasheet TI)."
-			(at 0 0 0)
+		(property "Note_Montage" "Resistance serie de la LED verte D2 (OK), pilotee par IO5."
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "82acfd41-a231-4b11-a85a-91541b0f9c37")
+			(uuid "89051476-a5a0-4909-952e-0e7e59158f7f")
 			(effects
 				(font
 					(size 1 1)
@@ -15295,6 +15323,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "77212f4b-503a-4880-a112-452ec3c18c87")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Note_Montage" "Pont de mesure batterie, branche haute (VBAT -> VBAT_SENSE). 1 Mohm 1 % : environ 2 uA de fuite permanente sur l'accu."
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0f3f7a90-e0aa-460b-bb18-edb9a917faad")
 			(effects
 				(font
 					(size 1 1)

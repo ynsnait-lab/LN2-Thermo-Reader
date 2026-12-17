@@ -2,25 +2,32 @@
 
 Les dates sont celles des fichiers KiCad. Chaque version publiée a un tag git (`v1.9.2`, `v1.9.3`…) et, quand elle est bonne pour la fabrication, une Release GitHub avec les gerbers, la BOM et le fichier de placement.
 
-## V1.9.3 (en cours)
+## V1.9.3 (en cours, branche `v1.9.3`)
 
-Corrections issues de la revue du 10 novembre 2026 et du contrôle KiCad du 17 décembre 2026 (ERC, et DRC avec parité schéma/PCB).
+Corrections issues de la revue du 10 novembre 2026 et du contrôle KiCad du 17 décembre 2026. Contrôles à la date du 17 décembre : ERC sans erreur, DRC sans erreur ni connexion manquante, parité schéma/PCB propre à un avertissement près (voir plus bas).
 
-### Bloquant : à corriger avant toute fabrication
+### Fait
 
-- A1 (ESP32 DevKit V1, 30 broches) : empreinte en miroir. Avec le DevKit enfiché composants vers le haut, sa broche 3V3 tombe sur le net +5V et l'ESP32 grille à la mise sous tension. Il faut échanger les deux rangées de l'empreinte et rerouter.
-- A1 : entraxe des rangées à 25,0 mm, à passer à 25,4 mm (mesuré sur le DevKit : 26,15 mm hors tout, broches de 0,6 mm).
-- Fichiers de production à régénérer : la BOM et le placement datent du 5 août, le PCB du 2 septembre (C4, R1 et R16 ont bougé, C4 est polarisé).
+- **A1, empreinte de l'ESP32 DevKit V1 (30 broches) corrigée.** Les deux rangées étaient inversées : le +5V arrivait sur la broche 3V3 du DevKit. Rangées remises dans le bon sens, entraxe porté de 25,0 à 25,4 mm, pastille 1 carrée, nom des 30 broches en sérigraphie. Le cuivre a été gardé : ce sont les nets qui ont été réaffectés aux broches réellement sous les pistes. Seuls le +5V, le +3V3, MISO, FLT, STAT1 et LED_OK ont été reroutés.
+- **Nouveau brochage de l'ESP32** (détail dans le README) : MISO quitte IO12, qui fixe la tension de la flash au démarrage. IO2, IO12, RX0 et TX0 restent libres.
+- **Mesure de la tension batterie** : pont R17/R18 (2 × 1 MΩ 1 %) et C10 (100 nF) vers IO35 (ADC1). VBAT/2, soit 2,1 V pour un accu plein, environ 2 µA de fuite.
+- **R14** : 100 kΩ → 10 kΩ. **R4** : 806 kΩ → 768 kΩ, la sortie du boost descend d'environ 5,44 V à 5,16 V et la protection en surtension retrouve de la marge.
+- **Parité schéma/PCB** : valeurs, codes LCSC et références fabricant alignés sur le schéma, attributs « ne pas monter » corrigés (J_TC1 non monté, J5 monté).
+- **Sérigraphie** : TP1 et TP3 avaient leurs étiquettes inversées (SYS et 3V3), corrigé. Ancien marquage IO32/IO27 retiré.
+- **Bibliothèques** : symbole et empreinte de l'ESP32 et du connecteur USB-C 632723300011 mis à jour dans `LN2_libs/`.
+- **Schéma** : notes de câblage de la feuille MCU réécrites avec le nouveau brochage ; notes de montage de A1 (entraxe 25,4 mm), R1, R2, R17, R18 et C10 corrigées.
 
-### À corriger dans la même passe
+### Avertissement DRC connu
 
-- R14 : valeur du tirage de grille à revoir.
-- R4 : la marge sur la protection en surtension du 5 V n'est que de 110 mV.
-- MISO sur IO12 : IO12 fixe la tension de la flash au démarrage de l'ESP32, la broche est à déplacer.
-- Mesure de la tension batterie à ajouter (pont diviseur vers une entrée ADC1).
-- Parité schéma/PCB : 25 écarts relevés par le DRC (codes LCSC, valeurs des trous de fixation H2, H4 et H5, attributs « ne pas monter » de J_TC1 et J5, broches TC+/TC- de U1 et GND1 de J4 sans pastille correspondante).
-- Soudure froide : prévoir une empreinte TMP117 contre l'embase J_TC1, à monter ou non selon la précision demandée, et l'étalonnage dans l'azote côté firmware.
-- BOM : remplacer les codes LCSC (propres à JLCPCB) par les références fabricant et distributeur, pour une commande chez un fournisseur référencé ESRF.
+U1 (module Adafruit MAX31856) : ses broches TC+ et TC- sont le bornier à vis du module, raccordé à J2 par des fils, pas des pastilles de la carte. KiCad le signale pour TC+ et TC-. Les deux avertissements ont la même clé d'exclusion et KiCad n'en exclut qu'un : celui de TC+ (broche 10) reste affiché. Il est sans conséquence.
+
+### Reste à faire avant la fabrication
+
+- **Notes de montage décalées** : le champ `Note_Montage` d'une quarantaine de composants porte la note d'un autre composant (héritage de la renumérotation de la V8 ; par exemple R4 a celle d'un point de test, les diodes SS34 celle de l'embase thermocouple). À réécrire avant d'exporter la BOM pour l'assembleur. En attendant, ne pas s'en servir.
+- **Soudure froide** : selon l'usage confirmé par Yves (détection de niveau ou mesure précise), ajouter ou non une empreinte TMP117 contre l'embase, et l'étalonnage dans l'azote côté firmware.
+- **BOM** : remplacer les codes LCSC (propres à JLCPCB) par les références fabricant et distributeur, pour une commande chez un fournisseur référencé ESRF. Quantité et assemblage (fournisseur ou atelier) à préciser.
+- **Fichiers de production** à générer une fois la carte relue dans KiCad : gerbers, perçages, BOM, placement. Ils iront dans la Release `v1.9.3`.
+- **J4 (USB-C)** : vérifier avec le fournisseur qu'il est bien traité en traversant.
 
 ## Rangement du dépôt (17 décembre 2026)
 

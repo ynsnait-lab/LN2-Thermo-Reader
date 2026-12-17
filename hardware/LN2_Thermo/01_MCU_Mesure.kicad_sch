@@ -352,7 +352,7 @@
 					)
 				)
 			)
-			(property "Note_Montage" "Souder les 2 barrettes femelles 1x15 pas 2,54 (entraxe 22,86 mm) AVEC l'ESP32 enfiche dessus, qui sert de gabarit. Son USB-C affleure la tranche droite. WiFi : preferer la variante WROOM-32U + antenne SMA deportee a travers le panneau droit (le capot de blindage etouffe l'antenne imprimee)."
+			(property "Note_Montage" "Souder les 2 barrettes femelles 1x15 pas 2,54 (entraxe 25,4 mm, VIN et 3V3 cote USB-C) AVEC l'ESP32 enfiche dessus, qui sert de gabarit. Son USB-C affleure la tranche droite. WiFi : preferer la variante WROOM-32U + antenne SMA deportee a travers le panneau droit (le capot de blindage etouffe l'antenne imprimee)."
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5370,7 +5370,7 @@
 				)
 			)
 		)
-		(property "Note_Montage" "Diviseur FB, branche basse (<= 300k impose par la datasheet TI)."
+		(property "Note_Montage" "Pont de mesure batterie, branche haute (VBAT -> VBAT_SENSE). 1 Mohm 1 % : environ 2 uA de fuite permanente sur l'accu."
 			(at 95.25 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -5481,7 +5481,7 @@
 				)
 			)
 		)
-		(property "Note_Montage" "Diviseur FB, branche basse (<= 300k impose par la datasheet TI)."
+		(property "Note_Montage" "Pont de mesure batterie, branche basse (VBAT_SENSE -> GND). Meme valeur que R17 : VBAT_SENSE = VBAT / 2, soit 2,1 V a 4,2 V."
 			(at 95.25 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -5592,7 +5592,7 @@
 				)
 			)
 		)
-		(property "Note_Montage" "Au plus pres du pad VIN du support du module."
+		(property "Note_Montage" "Condensateur du pont batterie : avec 500 kohm de source, il fournit le courant d'echantillonnage de l'ADC (IO35) et filtre le bruit."
 			(at 102.87 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -7009,7 +7009,7 @@
 				)
 			)
 		)
-		(property "Note_Montage" "Souder les 2 barrettes femelles 1x15 pas 2,54 (entraxe 22,86 mm) AVEC l'ESP32 enfiche dessus, qui sert de gabarit. Son USB-C affleure la tranche droite. WiFi : preferer la variante WROOM-32U + antenne SMA deportee a travers le panneau droit (le capot de blindage etouffe l'antenne imprimee)."
+		(property "Note_Montage" "Souder les 2 barrettes femelles 1x15 pas 2,54 (entraxe 25,4 mm, VIN et 3V3 cote USB-C) AVEC l'ESP32 enfiche dessus, qui sert de gabarit. Son USB-C affleure la tranche droite. WiFi : preferer la variante WROOM-32U + antenne SMA deportee a travers le panneau droit (le capot de blindage etouffe l'antenne imprimee)."
 			(at 104.14 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -8481,7 +8481,7 @@
 				)
 			)
 		)
-		(property "Note_Montage" "Diviseur FB, branche basse (<= 300k impose par la datasheet TI)."
+		(property "Note_Montage" "Resistance serie de la LED verte D2 (OK), pilotee par IO5."
 			(at 41.91 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -9659,7 +9659,7 @@
 				)
 			)
 		)
-		(property "Note_Montage" "Diviseur FB, branche basse (<= 300k impose par la datasheet TI)."
+		(property "Note_Montage" "Resistance serie de la LED rouge D1 (defaut), pilotee par IO18."
 			(at 33.02 90.17 0)
 			(hide yes)
 			(show_name no)

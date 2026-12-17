@@ -8,7 +8,7 @@ Conçue à l'ESRF (European Synchrotron Radiation Facility, Grenoble) — groupe
 
 ## État du projet
 
-Version courante : V1.9.2 (PCB du 2 septembre 2026). Aucune carte n'a encore été fabriquée : rien de ce qui suit n'a été validé sur du matériel réel.
+Version publiée : V1.9.2 (PCB du 2 septembre 2026). Version en cours : V1.9.3, sur la branche `v1.9.3`. Aucune carte n'a encore été fabriquée : rien de ce qui suit n'a été validé sur du matériel réel.
 
 > **Ne pas fabriquer la V1.9.2.** L'empreinte de l'ESP32 (A1) est en miroir : le 5 V arrive sur la broche 3V3 du DevKit et le détruit à la mise sous tension. La V1.9.3 corrige ce défaut et les autres points de la revue de novembre, listés dans [`CHANGELOG.md`](CHANGELOG.md).
 
@@ -38,11 +38,11 @@ Version courante : V1.9.2 (PCB du 2 septembre 2026). Aucune carte n'a encore ét
 |---|---|
 | Dimensions | 53,8 × 56,5 mm |
 | Empilage | 4 couches, 1,6 mm, HASL sans plomb |
-| Empreintes / pastilles | 60 / 188 |
-| Nets | 36 |
-| Routage | 581 segments, 239 vias |
+| Empreintes / pastilles | 63 / 192 |
+| Nets | 37 |
+| Routage | 600 segments, 243 vias |
 | Plans de masse | 4 (F.Cu, In1, In2, B.Cu) |
-| Assemblage | 41 composants CMS, 123 points de soudure par carte |
+| Assemblage | 43 composants CMS montés (chiffres de la V1.9.3) |
 
 ---
 
@@ -72,9 +72,24 @@ C'est le comportement recherché. **Aucun pontage n'est prévu pour le contourne
 
 Les broches d'état du chargeur (STAT1, STAT2) ne suffisent pas à détecter un défaut de température : la table 5-1 de Microchip donne, pour *Temperature Fault*, la combinaison (Hi-Z, Hi-Z, L) — **identique à celle de la mise en veille**. Les deux états sont indiscernables.
 
-La broche **PG** (*Power Good*) est donc câblée en plus, sur IO32, et c'est elle qui lève l'ambiguïté. STAT1 et STAT2 vont sur IO26 et IO27.
+La broche **PG** (*Power Good*) est donc câblée en plus, sur IO19, et c'est elle qui lève l'ambiguïté. STAT1 et STAT2 vont sur IO17 et IO16 (brochage V1.9.3).
 
 Ces trois sorties sont à drain ouvert : elles sont tirées au +3V3 par des résistances de 100 kΩ. Sans ces tirages, une LED en série ne suffit pas à établir un niveau haut valide — le nœud flotte à ~2,6 V, soit 120 mV au-dessus du seuil.
+
+---
+
+## Brochage de l'ESP32 (V1.9.3)
+
+| Signal | GPIO | | Signal | GPIO |
+|---|---|---|---|---|
+| SPI SCK | IO4 | | LED verte (OK) | IO5 |
+| SPI MOSI | IO15 | | LED rouge (défaut) | IO18 |
+| SPI MISO | IO23 | | PG du chargeur | IO19 |
+| CS du MAX31856 | IO13 | | STAT1 du chargeur | IO17 |
+| FLT du MAX31856 | IO22 | | STAT2 du chargeur | IO16 |
+| DRDY du MAX31856 | IO21 | | Tension batterie (VBAT/2) | IO35 |
+
+Le détail (broches du DevKit, niveaux actifs, broches libres) est dans [`firmware/README.md`](firmware/README.md).
 
 ---
 
@@ -130,7 +145,7 @@ Les fichiers de fabrication sont générés depuis le projet (plugin Fabrication
 Deux points à vérifier avant toute commande :
 
 - **J4 (USB-C)** est traversant : à confirmer avec le fournisseur, certaines bases le décrivent en CMS.
-- **La marge de protection en surtension du 5 V est de 110 mV.** Mesurer V5BST sur TP5 à la première mise sous tension de chaque carte. Au-delà de 5,45 V, remplacer R4 (806 kΩ) par 787 kΩ.
+- **Tension du boost** : R4 passe de 806 kΩ à 768 kΩ en V1.9.3, la sortie du boost descend à environ 5,16 V. Mesurer quand même le rail 5 V sur TP5 à la première mise sous tension de chaque carte.
 
 Le plan de mise en service détaille la séquence complète.
 
