@@ -719,31 +719,31 @@
 		(uuid "20dcbc8b-e0ac-4d69-a7ec-0a6f3a6dc107")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/LN2_libs/3d/Femelle_1x15_H8.5.wrl"
+	(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x15_P2.54mm_Vertical.step"
 		(offset
-			(xyz 17.78 -12.7 0)
+			(xyz 0 12.7 0)
 		)
 		(scale
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz 0 0 -90)
+			(xyz 0 0 90)
 		)
 	)
-	(model "${KIPRJMOD}/LN2_libs/3d/Femelle_1x15_H8.5.wrl"
+	(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x15_P2.54mm_Vertical.step"
 		(offset
-			(xyz 17.78 12.7 0)
+			(xyz 0 -12.7 0)
 		)
 		(scale
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz 0 0 -90)
+			(xyz 0 0 90)
 		)
 	)
 	(model "${KIPRJMOD}/LN2_libs/3d/ESP32_DevKitV1_30_simplifie.wrl"
 		(offset
-			(xyz 0 0 0.05)
+			(xyz 0 0 1.65)
 		)
 		(scale
 			(xyz 1 1 1)

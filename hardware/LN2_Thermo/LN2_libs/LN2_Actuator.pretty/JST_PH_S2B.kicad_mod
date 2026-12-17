@@ -27,6 +27,7 @@
 		)
 	)
 	(model "${KIPRJMOD}/LN2_libs/3d/Batterie_18650.step"
+		(hide yes)
 		(offset
 			(xyz -38 28 9.5)
 		)
