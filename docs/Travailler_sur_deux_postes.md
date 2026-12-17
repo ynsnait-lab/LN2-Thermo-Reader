@@ -7,7 +7,7 @@ Le dépôt GitHub est la seule version de référence. Le Mac et le PC de l'ESRF
 | Poste | Dossier |
 |---|---|
 | Mac | `~/Globale - Dossiers/01 — PRO — ESRF/Électronique — Conception/LN2-Thermo-Reader` |
-| PC ESRF | dans `Documents\GitHub\`, hors OneDrive |
+| PC ESRF | `C:\Users\naitbena\GitHub\LN2-Thermo-Reader`, hors OneDrive (pas dans Documents, qui peut être redirigé vers OneDrive) |
 
 Jamais de clone dans un dossier OneDrive : OneDrive et git écrivent tous les deux dans le dossier `.git`, et le dépôt finit corrompu.
 
@@ -18,7 +18,8 @@ Avec GitHub Desktop : *File → Clone repository*, choisir `ynsnait-lab/LN2-Ther
 Avec Git for Windows, dans un terminal :
 
 ```bat
-cd %USERPROFILE%\Documents\GitHub
+mkdir %USERPROFILE%\GitHub
+cd %USERPROFILE%\GitHub
 git clone https://github.com/ynsnait-lab/LN2-Thermo-Reader.git
 cd LN2-Thermo-Reader
 git config user.name "ynsnait-lab"
@@ -77,4 +78,4 @@ Les fichiers de fabrication ne vont jamais dans la branche principale : ils se r
 
 ## Ce que git ignore
 
-Les préférences locales de KiCad (`*.kicad_prl`), ses sauvegardes (`*-backups/`), caches et verrous, le dossier `production/` et les modèles 3D (`.step`, `.stl`, `.wrl`). La liste complète est dans `.gitignore`.
+Les préférences locales de KiCad (`*.kicad_prl`), ses sauvegardes (`*-backups/`), caches et verrous, le dossier `production/` et les fichiers de CAO mécanique (`.step`, `.stl`, `.wrl`). Exception : les modèles 3D de la carte, dans `hardware/LN2_Thermo/LN2_libs/3d/`, sont versionnés pour que la vue 3D soit la même sur les deux postes. La liste complète est dans `.gitignore`.

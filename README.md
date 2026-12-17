@@ -134,7 +134,14 @@ Les bibliothèques du projet (`LN2_libs/`) sont déclarées dans les tables du p
 
 ### Modèles 3D
 
-Les modèles 3D (`.step`, `.stl`) **ne sont pas versionnés** — ils représentaient 763 Mo, soit 82 % du projet, pour des fichiers qui se retéléchargent depuis les sites des fabricants. KiCad signalera leur absence dans la visionneuse 3D ; le reste fonctionne normalement.
+Chaque pièce de la carte a son modèle 3D, avec des chemins qui marchent sur n'importe quel poste :
+
+- les composants courants (résistances, condensateurs, diodes, boîtiers, borniers, barrettes) prennent les modèles de la bibliothèque installée avec KiCad (`${KICAD10_3DMODEL_DIR}`) ;
+- les pièces propres au projet (ESP32 DevKit et module MAX31856 simplifiés, USB-C Würth, embase thermocouple RS PRO, supports) sont dans `hardware/LN2_Thermo/LN2_libs/3d/`, versionnées (4 Mo). Les gros fichiers STEP y sont compressés (`.stpZ`), KiCad les lit tels quels.
+
+L'ESP32, le module MAX31856 et l'embase J_TC1 sont marqués « non montés » (DNP) : le fournisseur ne les pose pas. La vue 3D de KiCad peut les masquer ; il faut alors activer l'affichage des modèles DNP dans les options d'apparence de la vue 3D. Le modèle de l'accu 18650 est attaché à J6 mais masqué par défaut.
+
+Les autres fichiers de CAO mécanique (assemblages complets, STL) ne sont pas versionnés.
 
 ---
 
