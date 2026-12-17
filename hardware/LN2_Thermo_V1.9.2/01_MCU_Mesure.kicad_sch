@@ -7,7 +7,7 @@
 	(title_block
 		(title "ESP32, module MAX31856, EMBASE thermocouple type K, LED, points de test, fixations")
 		(date "2026-07-26")
-		(rev "1.9.1")
+		(rev "1.9.2")
 		(company "ESRF - Groupe Sample Environment - Projet LN2-ACTUATOR")
 		(comment 1 "ESP32 et module 100% enfichables (supports 2x15 et 1x9)")
 		(comment 2 "SPI : SLED : OK=IO25 / ERR=IO33")
@@ -6259,7 +6259,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C5183929"
+		(property "LCSC" ""
 			(at 245.11 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -6751,7 +6751,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C5183929"
+		(property "LCSC" ""
 			(at 226.06 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -7223,7 +7223,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C380332"
+		(property "LCSC" "C440198"
 			(at 176.53 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -7842,7 +7842,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C413175"
+		(property "LCSC" "C17630"
 			(at 41.91 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -8833,7 +8833,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C125090"
+		(property "LCSC" "C2297"
 			(at 41.91 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -9020,7 +9020,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C413175"
+		(property "LCSC" "C17630"
 			(at 33.02 90.17 0)
 			(hide yes)
 			(show_name no)

@@ -7,7 +7,7 @@
 	(title_block
 		(title "3 sources 5 V + charge Li-ion 1S (power-path) + boost")
 		(date "2026-07-26")
-		(rev "1.9.1")
+		(rev "1.9.2")
 		(company "ESRF - Groupe Sample Environment - Projet LN2-ACTUATOR")
 		(comment 1 "Bornier 5 V protege (F1 + TVS) | USB-C dedie 24 br | accu Li-ion 1S")
 		(comment 2 "Chargeur MCP73833 249 mA + protection thermique NTC + partage de charge Q2/D13")
@@ -8414,7 +8414,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C54916866"
+		(property "LCSC" "C52306"
 			(at 261.62 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -10423,7 +10423,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C54916866"
+		(property "LCSC" "C52306"
 			(at 100.33 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -10908,7 +10908,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C54916866"
+		(property "LCSC" "C52306"
 			(at 274.32 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -11772,7 +11772,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C5183929"
+		(property "LCSC" ""
 			(at 50.8 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -12812,7 +12812,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C5183929"
+		(property "LCSC" ""
 			(at 118.11 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -12998,7 +12998,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C54916866"
+		(property "LCSC" "C52306"
 			(at 250.19 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -13892,7 +13892,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C125090"
+		(property "LCSC" "C2297"
 			(at 168.91 182.88 0)
 			(hide yes)
 			(show_name no)

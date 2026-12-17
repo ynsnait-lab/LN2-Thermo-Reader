@@ -78,11 +78,11 @@
       ],
       "drc_exclusions": [
         [
-          "via_dangling|64500000|110100000|5bcbd579-4686-4818-b87d-3f3510a075d9|00000000-0000-0000-0000-000000000000",
-          "Via de contrôle"
+          "via_dangling|64475000|110625000|5bcbd579-4686-4818-b87d-3f3510a075d9|00000000-0000-0000-0000-000000000000",
+          "Pour tests"
         ],
         [
-          "via_dangling|67500000|110100000|9a72413f-2f93-4e7e-9c4d-fd6d3ca682e7|00000000-0000-0000-0000-000000000000",
+          "via_dangling|67475000|110625000|9a72413f-2f93-4e7e-9c4d-fd6d3ca682e7|00000000-0000-0000-0000-000000000000",
           "Pour tests"
         ]
       ],
@@ -263,7 +263,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "1.9.1"
+      "sch_revision": "1.9.2"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -711,8 +711,9 @@
     "last_paths": {
       "idf": "",
       "netlist": "./",
-      "plot": "Fabrication/V1.9.2-Gerber/",
+      "plot": "Production/Last-Gerber/",
       "specctra_dsn": "",
+      "step": "",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -723,7 +724,7 @@
       "method": 0,
       "sort_order": 0
     },
-    "bom_export_filename": "production\\Production-LN2_Thermo.V1.9.csv",
+    "bom_export_filename": "Production\\Last-Gerber\\LN2_Thermo.V1.9.2.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ",",

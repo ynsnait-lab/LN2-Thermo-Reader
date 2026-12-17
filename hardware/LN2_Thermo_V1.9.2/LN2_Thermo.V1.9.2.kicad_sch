@@ -5,9 +5,9 @@
 	(uuid "0ca00443-40f7-5a86-a849-a504df857b43")
 	(paper "A4")
 	(title_block
-		(title "LN2 THERMO-READER V1.9 - Vue d'ensemble (hierarchie + synoptique)")
+		(title "LN2 THERMO-READER V1.9.2 - Vue d'ensemble")
 		(date "2026-07-26")
-		(rev "1.9.1")
+		(rev "1.9.2")
 		(company "ESRF - Groupe Sample Environment - Projet LN2-THERMO_READER")
 		(comment 1 "Racine : synoptique + renvois vers les 2 feuilles")
 		(comment 2 "Feuille 2 : MCU & mesure thermocouple | Feuille 3 : alimentation 3 sources")
@@ -145,7 +145,7 @@
 		)
 		(uuid "309c12c4-52aa-5b21-8a31-7c2563dccb8e")
 	)
-	(text "LN2 THERMO-READER  V1.9.1"
+	(text "LN2 THERMO-READER  V1.9.2"
 		(exclude_from_sim no)
 		(at 18 26 0)
 		(effects
@@ -1397,7 +1397,7 @@
 		)
 		(uuid "4981febd-cd70-55d4-85c7-a8a2dc10e370")
 		(property "Sheetname" "MCU & Mesure TC"
-			(at 18 135.28 0)
+			(at 18 135.2896 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1409,7 +1409,7 @@
 			)
 		)
 		(property "Sheetfile" "01_MCU_Mesure.kicad_sch"
-			(at 18 156.72 0)
+			(at 18 156.4754 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
