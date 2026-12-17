@@ -287,7 +287,8 @@
 		(remove_unused_layers no)
 		(solder_mask_margin 0.102)
 	)
-	(model "${KIPRJMOD}/3D/3817564.stp"
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/LN2_libs/3d/RS_PRO_381-7564.stpZ"
 		(offset
 			(xyz 10.5 0 4)
 		)
@@ -298,5 +299,4 @@
 			(xyz 0 0 0)
 		)
 	)
-	(embedded_fonts no)
 )

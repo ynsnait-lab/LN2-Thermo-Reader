@@ -730,17 +730,6 @@
 			(xyz 0 0 -90)
 		)
 	)
-	(model "${KIPRJMOD}/LN2_libs/3d/ESP32_DevKitV1_30_simplifie.wrl"
-		(offset
-			(xyz 0 0 0.05)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz 0 0 0)
-		)
-	)
 	(model "${KIPRJMOD}/LN2_libs/3d/Femelle_1x15_H8.5.wrl"
 		(offset
 			(xyz 17.78 12.7 0)
@@ -752,7 +741,18 @@
 			(xyz 0 0 -90)
 		)
 	)
-	(model "C:/Users/naitbena/Personal/OneDrive/OneDrive - Ynov/02 - Alternance ESRF/LN2_Actuator_ESP32_Shield/05_Rendus/3D - CAO/gabaritesp32.STEP"
+	(model "${KIPRJMOD}/LN2_libs/3d/ESP32_DevKitV1_30_simplifie.wrl"
+		(offset
+			(xyz 0 0 0.05)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	(model "${KIPRJMOD}/LN2_libs/3d/Gabarit_ESP32.step"
 		(offset
 			(xyz -7 11.5 0)
 		)
@@ -763,7 +763,7 @@
 			(xyz -90 0 0)
 		)
 	)
-	(model "C:/Users/naitbena/Personal/OneDrive/OneDrive - Ynov/02 - Alternance ESRF/LN2_Actuator_ESP32_Shield/05_Rendus/3D - CAO/gabaritesp32.STEP"
+	(model "${KIPRJMOD}/LN2_libs/3d/Gabarit_ESP32.step"
 		(offset
 			(xyz 41.5 -12.5 0)
 		)

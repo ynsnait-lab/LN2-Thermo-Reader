@@ -68,3 +68,8 @@ venv/
 .Trashes
 Thumbs.db
 desktop.ini
+
+# Exception : les modèles 3D de la carte elle-même (une dizaine, 4,5 Mo) sont versionnés,
+# pour que la vue 3D marche sur le Mac comme sur le PC de l'ESRF.
+!hardware/LN2_Thermo/LN2_libs/3d/
+!hardware/LN2_Thermo/LN2_libs/3d/*

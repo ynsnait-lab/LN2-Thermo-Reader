@@ -903,7 +903,7 @@
 		)
 	)
 	(embedded_fonts no)
-	(model "C:/Users/naitbena/Personal/Test en vrac/kicad down/2/632723300011.step"
+	(model "${KIPRJMOD}/LN2_libs/3d/Wurth_632723300011.stpZ"
 		(offset
 			(xyz 0 -0.75 1.5)
 		)

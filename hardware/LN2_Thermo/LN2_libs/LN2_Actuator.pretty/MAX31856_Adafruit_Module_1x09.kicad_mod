@@ -442,4 +442,48 @@
     (scale (xyz 1 1 1))
     (rotate (xyz 0 0 0))
   )
+	(model "${KIPRJMOD}/LN2_libs/3d/Samtec_SSA-109-S-T.stpZ"
+		(offset
+			(xyz -11.5 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+	(model "${KIPRJMOD}/LN2_libs/3d/MAX31856_Module_simplifie.wrl"
+		(offset
+			(xyz 0 0 -1.5)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	(model "${KIPRJMOD}/LN2_libs/3d/Barrette_male_1x9_P2.54.stpZ"
+		(offset
+			(xyz -29.25 0 6)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+	(model "${KIPRJMOD}/LN2_libs/3d/Support_MAX31856.step"
+		(offset
+			(xyz 9.5 16.65 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

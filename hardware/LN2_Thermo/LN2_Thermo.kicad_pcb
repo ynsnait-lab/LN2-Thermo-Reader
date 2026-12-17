@@ -318,6 +318,17 @@
 			(uuid "29719acc-e078-4d54-90f9-7a26987acbb0")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1812_4532Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "LN2_Actuator:D_SMA"
 		(layer "F.Cu")
@@ -491,6 +502,17 @@
 			(uuid "67a576cf-b4c9-4070-b6b3-70af28707f1c")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SMA.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "LN2_Actuator:L_4040"
 		(layer "F.Cu")
@@ -654,6 +676,17 @@
 			(uuid "5c2ad639-8001-4f90-914a-c9da48f71324")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Coilcraft_XAL4020-XXX.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "LN2_Actuator:MSOP-10_3x3mm_P0.5mm"
 		(layer "F.Cu")
@@ -2103,7 +2136,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "C:/Users/naitbena/Personal/Test en vrac/kicad down/2/632723300011.step"
+		(model "${KIPRJMOD}/LN2_libs/3d/Wurth_632723300011.stpZ"
 			(offset
 				(xyz 0 -0.75 1.5)
 			)
@@ -2112,17 +2145,6 @@
 			)
 			(rotate
 				(xyz 90 0 -180)
-			)
-		)
-		(model "${KIPRJMOD}/632723300011/1621817.stp"
-			(offset
-				(xyz 0 -0.75 1.5)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz -90 -180 -0)
 			)
 		)
 	)
@@ -2298,6 +2320,17 @@
 			(uuid "8989ecb9-7e34-4ab4-b6d2-69eeb9a4053c")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SMA.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "LN2_Actuator:MountingHole_2.7mm"
 		(layer "F.Cu")
@@ -2756,6 +2789,17 @@
 			(uuid "1a99f3b1-b015-49e8-9ca6-209874d97994")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SMA.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "LN2_Actuator:R_0805_2012Metric"
 		(layer "F.Cu")
@@ -3312,45 +3356,9 @@
 				(checksum "787118357A9C935516B82FEB06CFADA7")
 			)
 		)
-		(model "${KIPRJMOD}/LN2_libs/3d/PCC-SMP-K-5.step"
-			(hide yes)
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 90 180 90)
-			)
-		)
-		(model "${KIPRJMOD}/3D/PCC-SMP-K-5--3DModel-STEP-56544.STEP"
-			(hide yes)
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz -90 0 -90)
-			)
-		)
-		(model "${KIPRJMOD}/3D/3817564.stp"
+		(model "${KIPRJMOD}/LN2_libs/3d/RS_PRO_381-7564.stpZ"
 			(offset
 				(xyz 10.5 0 4)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
-		(model "${KIPRJMOD}/3D/7718916.stp"
-			(hide yes)
-			(offset
-				(xyz 0 17 4)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -4703,6 +4711,17 @@
 			(uuid "f63d43d8-863e-443b-8b44-19956c8ac0e0")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-563.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
 	(footprint "LN2_Actuator:ESP32_DevKitV1_30_Socket_2x15"
 		(layer "F.Cu")
@@ -5526,17 +5545,6 @@
 				(xyz 0 0 -90)
 			)
 		)
-		(model "${KIPRJMOD}/LN2_libs/3d/ESP32_DevKitV1_30_simplifie.wrl"
-			(offset
-				(xyz 0 0 0.05)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
 		(model "${KIPRJMOD}/LN2_libs/3d/Femelle_1x15_H8.5.wrl"
 			(offset
 				(xyz 17.78 12.7 0)
@@ -5548,7 +5556,18 @@
 				(xyz 0 0 -90)
 			)
 		)
-		(model "C:/Users/naitbena/Personal/OneDrive/OneDrive - Ynov/02 - Alternance ESRF/LN2_Actuator_ESP32_Shield/05_Rendus/3D - CAO/gabaritesp32.STEP"
+		(model "${KIPRJMOD}/LN2_libs/3d/ESP32_DevKitV1_30_simplifie.wrl"
+			(offset
+				(xyz 0 0 0.05)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/LN2_libs/3d/Gabarit_ESP32.step"
 			(offset
 				(xyz -7 11.5 0)
 			)
@@ -5559,7 +5578,7 @@
 				(xyz -90 0 0)
 			)
 		)
-		(model "C:/Users/naitbena/Personal/OneDrive/OneDrive - Ynov/02 - Alternance ESRF/LN2_Actuator_ESP32_Shield/05_Rendus/3D - CAO/gabaritesp32.STEP"
+		(model "${KIPRJMOD}/LN2_libs/3d/Gabarit_ESP32.step"
 			(offset
 				(xyz 41.5 -12.5 0)
 			)
@@ -6082,6 +6101,17 @@
 			(uuid "71fb6efe-52de-4e70-b696-1432c5d5cb5f")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1210_3225Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "LN2_Actuator:C_1210_3225Metric"
 		(layer "F.Cu")
@@ -6243,6 +6273,17 @@
 			(uuid "3c0a6f89-a87f-4c4a-802d-3f52bb52dc8d")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1210_3225Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "LN2_Actuator:MountingHole_3.2mm_M3"
 		(layer "F.Cu")
@@ -6560,6 +6601,17 @@
 			(uuid "07e82565-8395-5958-96b6-42c7070b8bee")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1812_4532Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "LN2_Actuator:MountingHole_2.7mm"
 		(layer "F.Cu")
@@ -7118,7 +7170,7 @@
 			(uuid "6f30b1bc-1fa7-483f-859b-6066abac273b")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/naitbena/Personal/OneDrive/OneDrive - Ynov/02 - Alternance ESRF/LN2_Actuator_ESP32_Shield/05_Rendus/3D - CAO/2081697.stp"
+		(model "${KIPRJMOD}/LN2_libs/3d/Samtec_SSA-109-S-T.stpZ"
 			(offset
 				(xyz -11.5 0 0)
 			)
@@ -7140,7 +7192,7 @@
 				(xyz 0 0 0)
 			)
 		)
-		(model "C:/Users/naitbena/Personal/OneDrive/OneDrive - Ynov/02 - Alternance ESRF/LN2_Actuator_ESP32_Shield/05_Rendus/3D - CAO/Embase a broche 2.54 x 9.STEP"
+		(model "${KIPRJMOD}/LN2_libs/3d/Barrette_male_1x9_P2.54.stpZ"
 			(offset
 				(xyz -29.25 0 6)
 			)
@@ -7151,7 +7203,7 @@
 				(xyz -90 0 0)
 			)
 		)
-		(model "C:/Users/naitbena/Personal/OneDrive/OneDrive - Ynov/02 - Alternance ESRF/LN2_Actuator_ESP32_Shield/05_Rendus/3D - CAO/support max.STEP"
+		(model "${KIPRJMOD}/LN2_libs/3d/Support_MAX31856.step"
 			(offset
 				(xyz 9.5 16.65 0)
 			)
@@ -7531,6 +7583,17 @@
 			(uuid "f3caa494-cb1e-4b50-81ef-05099c2cf1ba")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SMA.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "LN2_Actuator:C_0805_2012Metric"
 		(layer "F.Cu")
@@ -8280,6 +8343,17 @@
 			(uuid "4c4a953c-12a2-4601-b85c-a73cbede369c")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1210_3225Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "LN2_Actuator:D_SMA"
 		(layer "F.Cu")
@@ -8453,6 +8527,17 @@
 			(uuid "a3dbed22-2043-4bb3-9e4d-7ef3cc4c719c")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SMA.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "LN2_Actuator:C_1210_3225Metric"
 		(layer "F.Cu")
@@ -8614,6 +8699,17 @@
 			(uuid "5e659d5f-2928-4e6a-b55f-a465b323a2e6")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1210_3225Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "LN2_Actuator:C_0805_2012Metric"
 		(layer "B.Cu")
@@ -9964,6 +10060,17 @@
 			(uuid "b1ac6f4f-08fe-44e1-9c9f-ec8c0d7e9dc4")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_Tantalum_SMD.3dshapes/CP_EIA-7343-31_Kemet-D.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "LN2_Actuator:R_0805_2012Metric"
 		(layer "B.Cu")
@@ -11091,7 +11198,18 @@
 			(uuid "b27789a4-9e2a-4da6-94cf-a9e165c0d516")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/naitbena/Personal/OneDrive/OneDrive - Ynov/02 - Alternance ESRF/LN2_Actuator_ESP32_Shield/05_Rendus/3D - CAO/Batterie18650.STEP"
+		(model "${KICAD10_3DMODEL_DIR}/Connector_JST.3dshapes/JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/LN2_libs/3d/Batterie_18650.step"
 			(offset
 				(xyz -38 28 9.5)
 			)
