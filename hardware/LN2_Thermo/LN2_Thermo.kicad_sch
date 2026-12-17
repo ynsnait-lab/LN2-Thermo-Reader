@@ -5,9 +5,9 @@
 	(uuid "0ca00443-40f7-5a86-a849-a504df857b43")
 	(paper "A4")
 	(title_block
-		(title "LN2 THERMO-READER V1.9.2 - Vue d'ensemble")
-		(date "2026-07-26")
-		(rev "1.9.2")
+		(title "LN2 THERMO-READER V1.9.3 - Vue d'ensemble")
+		(date "2026-12-17")
+		(rev "1.9.3")
 		(company "ESRF - Groupe Sample Environment - Projet LN2-THERMO_READER")
 		(comment 1 "Racine : synoptique + renvois vers les 2 feuilles")
 		(comment 2 "Feuille 2 : MCU & mesure thermocouple | Feuille 3 : alimentation 3 sources")

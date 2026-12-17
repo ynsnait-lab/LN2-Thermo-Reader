@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "3 sources 5 V + charge Li-ion 1S (power-path) + boost")
-		(date "2026-07-26")
-		(rev "1.9.2")
+		(date "2026-12-17")
+		(rev "1.9.3")
 		(company "ESRF - Groupe Sample Environment - Projet LN2-ACTUATOR")
 		(comment 1 "Bornier 5 V protege (F1 + TVS) | USB-C dedie 24 br | accu Li-ion 1S")
 		(comment 2 "Chargeur MCP73833 249 mA + protection thermique NTC + partage de charge Q2/D13")
@@ -10470,7 +10470,7 @@
 				)
 			)
 		)
-		(property "Value" "100K"
+		(property "Value" "10K"
 			(at 253.42 106.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10512,7 +10512,7 @@
 				)
 			)
 		)
-		(property "MPN" "100k"
+		(property "MPN" "0805W8F1002T5E"
 			(at 248.92 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -10534,7 +10534,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25611"
+		(property "LCSC" "C17414"
 			(at 248.92 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -11930,7 +11930,7 @@
 				)
 			)
 		)
-		(property "Value" "806K/1%"
+		(property "Value" "768K/1%"
 			(at 115.824 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11972,7 +11972,7 @@
 				)
 			)
 		)
-		(property "MPN" "806k 1%"
+		(property "MPN" "ERJ-6ENF7683V"
 			(at 111.76 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -11994,7 +11994,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C63494"
+		(property "LCSC" "C410039"
 			(at 111.76 162.56 0)
 			(hide yes)
 			(show_name no)
