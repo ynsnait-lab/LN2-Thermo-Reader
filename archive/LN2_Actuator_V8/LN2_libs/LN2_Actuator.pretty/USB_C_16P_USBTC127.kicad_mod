@@ -1,5 +1,0 @@
-(footprint "USB_C_16P_USBTC127_OBSOLETE"
-  (version 20240108) (generator "claude_ln2")
-  (descr "OBSOLETE - NE PAS UTILISER. Remplacee par USB_C_USBTC127 (24br, verifiee datasheet CIE). Ce fichier peut etre supprime.")
-  (attr exclude_from_pos_files exclude_from_bom)
-)

@@ -4,8 +4,17 @@
 
 Conçue à l'ESRF (European Synchrotron Radiation Facility, Grenoble) — groupe *Sample Environment* — dans le cadre d'une alternance d'ingénieur mécatronique. La carte lit un thermocouple type K, s'alimente sur batterie 18650 rechargeable par USB-C, et communique ses mesures à un ESP32.
 
-> **Version courante : V1.9.2** — routage terminé, DRC propre, dossiers de fabrication générés.
-> Cartes non encore fabriquées : rien de ce qui suit n'a été validé sur du matériel réel.
+![Rendu 3D de la carte V1.9.2](docs/img/LN2_Thermo_V1.9.2_rendu.jpg)
+
+## État du projet
+
+Version courante : V1.9.2 (PCB du 2 septembre 2026). Aucune carte n'a encore été fabriquée : rien de ce qui suit n'a été validé sur du matériel réel.
+
+> **Ne pas fabriquer la V1.9.2.** L'empreinte de l'ESP32 (A1) est en miroir : le 5 V arrive sur la broche 3V3 du DevKit et le détruit à la mise sous tension. La V1.9.3 corrige ce défaut et les autres points de la revue de novembre, listés dans [`CHANGELOG.md`](CHANGELOG.md).
+
+- **Fait :** schémas, routage, audit fonctionnel, revue externe (novembre 2026).
+- **En cours :** V1.9.3, firmware ESP32.
+- **À faire :** fabrication chez un fournisseur référencé ESRF, mise en service, étalonnage dans l'azote liquide.
 
 ---
 
@@ -31,10 +40,9 @@ Conçue à l'ESRF (European Synchrotron Radiation Facility, Grenoble) — groupe
 | Empilage | 4 couches, 1,6 mm, HASL sans plomb |
 | Empreintes / pastilles | 60 / 188 |
 | Nets | 36 |
-| Routage | 568 segments, 238 vias |
+| Routage | 581 segments, 239 vias |
 | Plans de masse | 4 (F.Cu, In1, In2, B.Cu) |
 | Assemblage | 41 composants CMS, 123 points de soudure par carte |
-| Coût indicatif | ≈ 80–100 € l'unité pour une série de 5 |
 
 ---
 
@@ -74,25 +82,27 @@ Ces trois sorties sont à drain ouvert : elles sont tirées au +3V3 par des rés
 
 ```
 .
-├── docs/                        Conception, versioning, mise en service, retour d'expérience
 ├── hardware/
-│   └── LN2_Thermo_V1.9.2/       Projet KiCad courant
-│       ├── *.kicad_sch          Schémas (racine + 2 feuilles)
-│       ├── *.kicad_pcb          Circuit imprimé
-│       ├── LN2_libs/            Symboles et empreintes propres au projet
-│       └── Datasheet/           Documentation constructeur des composants critiques
-├── fabrication/                 Gerbers, BOM et CPL de la V1.9.2, tels qu'envoyés
-└── archive/                     Versions antérieures, V1.3 → V9 puis V1.9
+│   ├── LN2_Thermo/          Projet KiCad : schémas, PCB, bibliothèques du projet (LN2_libs/)
+│   └── datasheets/          Datasheets des composants critiques, avec un index
+├── firmware/                Code de l'ESP32 (à écrire)
+├── docs/                    Conception, mise en service, mesure, audit, retour d'expérience
+└── CHANGELOG.md             Historique des versions et corrections en cours
 ```
+
+Les versions ne sont plus des dossiers : chaque version a un tag git (`v1.9.2`, `v1.9.3`…). Les fichiers de fabrication (gerbers, BOM, placement) sont joints à la Release GitHub de la version qui part en fabrication ; ils ne sont pas dans la branche principale. Les anciennes versions (V1.3 à V9) et les dossiers de fabrication d'août restent disponibles dans le tag `v1.9.2`.
 
 ### Par où commencer
 
 | Document | Pour quoi |
 |---|---|
-| `docs/V1.9.2_Versioning_et_Conception.md` | Comment la carte est faite et pourquoi — généalogie V1 → V1.9.2, audit fonctionnel avant fabrication |
-| `docs/V1.9.2_Plan_Mise_en_Service.md` | Procédure de première mise sous tension, point de mesure par point de mesure |
+| `docs/V1.9.2_Versioning_et_Conception.md` | Comment la carte est faite et pourquoi : généalogie V1 → V1.9.2, audit avant fabrication |
+| `docs/V1.9.2_Note_Mesure_Thermocouple.md` | La chaîne de mesure et son budget d'erreur à −196 °C |
+| `docs/V1.9.2_Plan_Mise_en_Service.md` | Première mise sous tension, point de mesure par point de mesure |
+| `docs/V1.9.2_Audit_Fonctionnel.md` | Audit fonctionnel mené avant la fabrication |
 | `docs/V1.9.2_REX_Retour_Experience.md` | Ce que ce projet m'a appris, erreurs comprises |
-| `hardware/LN2_Thermo_V1.9.2/Datasheet/00_INDEX_Datasheets.md` | Index des datasheets, avec les valeurs vérifiées à la source |
+| `docs/Travailler_sur_deux_postes.md` | Travailler sur le Mac et le PC de l'ESRF avec git |
+| `hardware/datasheets/00_INDEX_Datasheets.md` | Index des datasheets, avec les valeurs vérifiées à la source |
 
 ---
 
@@ -101,11 +111,11 @@ Ces trois sorties sont à drain ouvert : elles sont tirées au +3V3 par des rés
 Conçu sous **KiCad 10.0**. Les versions antérieures ne liront pas ces fichiers.
 
 ```bash
-cd hardware/LN2_Thermo_V1.9.2
-open LN2_Thermo.V1.9.2.kicad_pro     # macOS
+git clone https://github.com/ynsnait-lab/LN2-Thermo-Reader.git
+open LN2-Thermo-Reader/hardware/LN2_Thermo/LN2_Thermo.kicad_pro     # macOS
 ```
 
-Les bibliothèques du projet (`LN2_libs/`) sont référencées en chemin relatif : rien à configurer.
+Les bibliothèques du projet (`LN2_libs/`) sont déclarées dans les tables du projet (`sym-lib-table`, `fp-lib-table`) avec des chemins relatifs : rien à configurer sur un nouveau poste.
 
 ### Modèles 3D
 
@@ -115,20 +125,18 @@ Les modèles 3D (`.step`, `.stl`) **ne sont pas versionnés** — ils représent
 
 ## Fabrication
 
-Les fichiers de `fabrication/` sont au format attendu par JLCPCB (gerbers, BOM, CPL). Deux points à vérifier avant toute commande :
+Les fichiers de fabrication sont générés depuis le projet (plugin Fabrication Toolkit) et joints à la Release GitHub de la version. La commande passe par un fournisseur référencé ESRF ; la BOM de la V1.9.3 portera donc les références fabricant et distributeur, plus seulement les codes LCSC de JLCPCB.
 
-- **J4 (USB-C)** est classé *Global Sourcing Part* chez JLCPCB, avec une description de boîtier « SMD » alors que l'empreinte est traversante. À confirmer auprès du fabricant.
+Deux points à vérifier avant toute commande :
+
+- **J4 (USB-C)** est traversant : à confirmer avec le fournisseur, certaines bases le décrivent en CMS.
 - **La marge de protection en surtension du 5 V est de 110 mV.** Mesurer V5BST sur TP5 à la première mise sous tension de chaque carte. Au-delà de 5,45 V, remplacer R4 (806 kΩ) par 787 kΩ.
 
 Le plan de mise en service détaille la séquence complète.
 
 ---
 
-## État et suites
-
-**Fait** — schémas, routage, DRC propre, dossiers de fabrication générés, audit fonctionnel effectué.
-
-**À faire** — fabriquer, assembler, valider sur matériel réel. Rien de ce dépôt n'a encore rencontré un fer à souder.
+## Suites
 
 **Pistes pour une V2**
 

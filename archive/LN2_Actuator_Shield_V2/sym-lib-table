@@ -1,5 +1,0 @@
-(sym_lib_table
-  (version 7)
-  (lib (name "LN2_Actuator")(type "KiCad")(uri "${KIPRJMOD}/LN2_libs/LN2_Actuator.kicad_sym")(options "")(descr "Bibliotheque projet LN2 Actuator"))
-  (lib (name "LN2_power")(type "KiCad")(uri "${KIPRJMOD}/LN2_libs/LN2_power.kicad_sym")(options "")(descr "Symboles d'alimentation projet"))
-)

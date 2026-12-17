@@ -8,6 +8,10 @@ fp-info-cache
 sym-lib-table.bak
 fp-lib-table.bak
 
+# Sorties de fabrication générées (gerbers, BOM, placement) : elles vont dans les Releases GitHub
+production/
+Production/
+
 # KiCad — sauvegardes automatiques
 *.bak
 *-backups/

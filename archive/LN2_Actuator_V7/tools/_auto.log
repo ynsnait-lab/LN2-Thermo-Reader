@@ -1,6 +1,0 @@
-base OK  grille 781x871
-stamping pads
-start routing
-  net TC_P
-  net TC_N
-  net VBUS_USB
